@@ -1,0 +1,10 @@
+  📝 plan → kanit/explain-3-sortmerge.txt
+  📝 plan → kanit/explain-4-broadcast.txt
+  📏 [Z5-performans] A_sortmerge_join_sure = 2.3149 s  (2.90 / 2.07 / 1.98)
+  📏 [Z5-performans] A_broadcast_join_sure = 1.2884 s  (1.20 / 1.45 / 1.22)
+  📏 [Z5-performans] A_hizlanma = 1.7968 kat  (sort-merge ÷ broadcast)
+  📏 [Z5-performans] B_shuffle_200_bolum_sure = 2.1744 s  (2.28 / 2.21 / 2.03)
+  📏 [Z5-performans] B_shuffle_8_bolum_sure = 0.9295 s  (0.93 / 0.94 / 0.91)
+  📏 [Z5-performans] B_hizlanma = 2.3394 kat  (200 ÷ 8 bölüm)
+  📝 kanit/spark-ui-asamalar.json
+SPARK_UI_HAZIR — 90 s açık: http://localhost:4040

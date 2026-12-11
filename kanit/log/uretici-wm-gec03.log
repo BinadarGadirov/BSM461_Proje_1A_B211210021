@@ -1,0 +1,17 @@
+→ Kafka 'satislar-wm-gec03' · acks=all · idempotent=açık
+→ Kafka 'satislar-wm-gec03' konusuna saniyede ~50 olay · geç oranı 0.3 (en fazla 2 dk) · Ctrl+C ile dur
+  500 olay gönderildi
+  1.000 olay gönderildi
+  1.500 olay gönderildi
+  2.000 olay gönderildi
+  2.500 olay gönderildi
+  3.000 olay gönderildi
+  3.500 olay gönderildi
+  4.000 olay gönderildi
+  4.500 olay gönderildi
+  5.000 olay gönderildi
+  5.500 olay gönderildi
+  6.000 olay gönderildi
+  6.500 olay gönderildi
+  7.000 olay gönderildi
+✓ toplam 7.500 olay

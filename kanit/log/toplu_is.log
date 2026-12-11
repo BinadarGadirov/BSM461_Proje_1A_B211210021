@@ -1,0 +1,44 @@
+  📏 [Z5-toplu] ham_satir_sayisi = 3000001 satır  (JSON satırı (tekrarlar dahil))
+  📏 [Z5-toplu] ham_dosya_sayisi = 14 dosya
+  📏 [Z5-toplu] ham_json_boyutu = 462495174 bayt
+  📏 [Z1-olcek] olay_basina_ortalama_bayt = 154.165 bayt/olay  (ham JSONL toplam bayt ÷ satır)
+  📏 [Z10-kirli] bos_adet = 471 kayıt
+  📏 [Z10-kirli] bos_birim_fiyat = 526 kayıt
+  📏 [Z10-kirli] bos_magaza_id = 519 kayıt
+  📏 [Z10-kirli] bos_siparis_id = 515 kayıt
+  📏 [Z10-kirli] bos_tur = 518 kayıt
+  📏 [Z10-kirli] bos_urun_id = 507 kayıt
+  📏 [Z10-kirli] eksik_adet = 511 kayıt
+  📏 [Z10-kirli] eksik_birim_fiyat = 503 kayıt
+  📏 [Z10-kirli] eksik_magaza_id = 518 kayıt
+  📏 [Z10-kirli] eksik_siparis_id = 484 kayıt
+  📏 [Z10-kirli] eksik_tur = 502 kayıt
+  📏 [Z10-kirli] eksik_urun_id = 505 kayıt
+  📏 [Z10-kirli] eksik_alanli_kayit_toplam = 3023 kayıt
+  📏 [Z10-kirli] bos_degerli_kayit_toplam = 3056 kayıt
+  📏 [Z10-kirli] urun_basina_farkli_fiyat_sayisi_en_fazla = 1 fiyat  (1 ise fiyat ürüne bağlı sabit → boş fiyat güvenle doldurulabilir)
+  📏 [Z10-kirli] fiyati_duzeltilen_kayit = 1029 kayıt  (birim_fiyat ürünün bilinen fiyatıyla dolduruldu)
+  📏 [Z10-kirli] karantinaya_alinan_kayit = 5050 kayıt  (zorunlu alan eksik/boş)
+  📏 [Z10-kirli] ayiklanan_tekrar_olay = 5929 kayıt  (aynı (siparis_id, olay_zamani))
+  📏 [Z10-kirli] ayni_id_farkli_icerik = 0 siparis_id  (0 ise tekrarlar birebir aynı satır → atmak bilgi kaybettirmez)
+  📏 [Z5-toplu] temiz_olay_sayisi = 2989022 olay
+  📏 [Z5-toplu] parquet_yazma_suresi = 25.5913 s
+  📏 [Z4-dosya] islenmis_parquet_dosya_sayisi = 14 dosya  (repartition(tarih) sonrası)
+  📏 [Z4-dosya] islenmis_parquet_ortalama_dosya = 9.32 MB
+  📏 [Z5-toplu] delta_yazma_suresi = 17.9384 s
+  📝 plan → kanit/explain-1.txt
+  📏 [Z5-toplu] T2_sorgu_suresi = 1.2989 s  (1960 satır sonuç)
+  📝 plan → kanit/explain-2.txt
+  📏 [Z5-toplu] T1_sorgu_suresi = 1.029 s
+  ✓ tablolar/satis/urun_fiyat  +  analiz/cikti/urun_fiyat.csv
+  ✓ tablolar/satis/urun_ozet  +  analiz/cikti/urun_ozet.csv
+  ✓ tablolar/satis/magaza_saat  +  analiz/cikti/magaza_saat.csv
+  ✓ tablolar/satis/magaza_ozet  +  analiz/cikti/magaza_ozet.csv
+  ✓ tablolar/satis/gunluk  +  analiz/cikti/gunluk.csv
+  ✓ tablolar/satis/kategori_ozet  +  analiz/cikti/kategori_ozet.csv
+  ✓ tablolar/satis/stok_son  +  analiz/cikti/stok_son.csv
+  📏 [T1] en_cok_ciro_getiren_urun = 1 urun_id  (net ciro 2887804634 TL · kategori spor)
+  📏 [T2] m2_basina_en_verimli_magaza = 9 magaza_id  (927194 TL/m² · Bursa)
+  📏 [T-stok] toplu_sonunda_kritik_urun = 0 ürün  (stok < 25)
+  📏 [T-stok] toplu_sonunda_negatif_stok = 0 ürün
+  📏 [Z5-toplu] toplam_is_suresi = 138.3212 s

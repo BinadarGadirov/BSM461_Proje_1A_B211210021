@@ -1,0 +1,12 @@
+13:17:06 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+13:17:07 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+AKIS_HAZIR etiket=tepe konu=satislar-tepe watermark=150 seconds pencere=5 minutes tetik=15 seconds cikti=s3a://tablolar/satis/akis/tepe/
+13:18:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 16354 milliseconds
+13:18:17 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 17405 milliseconds
+13:19:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 15887 milliseconds
+13:20:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 15547 milliseconds
+13:20:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 16754 milliseconds
+13:20:34 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 17250 milliseconds
+13:20:34 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 19309 milliseconds
+AKIS_DUR_ISTENDI — durdurma dosyası görüldü, sorgular düzgünce durduruluyor
+AKIS_BITTI

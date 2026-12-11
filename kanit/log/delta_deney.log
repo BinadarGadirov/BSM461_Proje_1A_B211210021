@@ -1,0 +1,15 @@
++-------+-------------------+---------+------------------------------------------------------------+------------------------------------------------------------+
+|version|          timestamp|operation|                                         operationParameters|                                            operationMetrics|
++-------+-------------------+---------+------------------------------------------------------------+------------------------------------------------------------+
+|      0|2026-12-11 12:05:20|    WRITE|               {mode -> Overwrite, partitionBy -> ["tarih"]}|{numFiles -> 416, numOutputRows -> 2808949, numOutputByte...|
+|      1|2026-12-11 12:05:23|    WRITE|                         {mode -> Append, partitionBy -> []}|{numFiles -> 4, numOutputRows -> 180073, numOutputBytes -...|
+|      2|2026-12-11 12:05:32| OPTIMIZE|{predicate -> [], zOrderBy -> [], clusterBy -> [], auto -...|{numRemovedFiles -> 420, numRemovedBytes -> 149294105, p2...|
++-------+-------------------+---------+------------------------------------------------------------+------------------------------------------------------------+
+
+  📏 [Z7-delta] surum_sayisi = 3 sürüm
+  📏 [Z7-delta] surum0_satir = 2808949 satır  (2026-12-09 hariç (versionAsOf 0 ile okundu))
+  📏 [Z7-delta] surum1_satir = 2989022 satır  (2026-12-09 eklendi)
+  📏 [Z7-delta] guncel_satir = 2989022 satır  (OPTIMIZE satır sayısını değiştirmez)
+  📏 [Z7-delta] optimize_oncesi_dosya = 420 dosya
+  📏 [Z7-delta] optimize_sonrasi_dosya = 14 dosya
+  📏 [Z7-delta] optimize_eklenen_silinen = 14/420 dosya

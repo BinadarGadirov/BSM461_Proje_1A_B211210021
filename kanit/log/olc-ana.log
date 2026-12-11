@@ -1,0 +1,11 @@
+  📏 [Z8-akis] ana_uretici_gonderilen = 7500 olay  (üretici çıktısı; tekrarlar hariç)
+  📏 [Z8-akis] ana_kafka_mesaj = 7515 mesaj  (tekrarlar dahil)
+  📏 [Z8-akis] ana_kirli_atilan = 9 mesaj  (zorunlu alanı eksik/boş)
+  📏 [Z8-akis] ana_tekrar = 15 mesaj  (aynı (siparis_id, olay_zamani))
+  📏 [Z8-akis] ana_tekil_gecerli_beklenen = 7491 olay
+  📏 [Z8-akis] ana_gec_olay_orani = 14.9913 %  (Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s)
+  📏 [Z8-akis] ana_bolum_dolulugu = 0:746 1:1740 2:527 3:956 4:1287 5:2259 mesaj  (en dolu ÷ ortalama = 1.80)
+  📏 [Z8-akis] ana_ciro_ciktidaki_olay = 7491 olay
+  📏 [Z8-akis] ana_ciro_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım watermark=150 seconds)
+  📏 [Z8-akis] ana_stok_ciktidaki_olay = 7491 olay
+  📏 [Z8-akis] ana_stok_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım watermark=150 seconds)

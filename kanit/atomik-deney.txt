@@ -1,0 +1,30 @@
+## Atomik yazma kontrolü — once
+beklenen tam satır sayısı: 2989022
+DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [1] · tablo sürümleri [(0, 'WRITE')]
+PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+
+## Atomik yazma kontrolü — sonra
+beklenen tam satır sayısı: 2989022
+DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [1] · tablo sürümleri [(0, 'WRITE')]
+PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+
+## Atomik yazma kontrolü — s3-kesintisi-sonrasi
+beklenen tam satır sayısı: 2989022
+DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [3] · tablo sürümleri [(0, 'WRITE'), (1, 'WRITE')]
+PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+
+## Atomik yazma kontrolü — s3-kesintisi-sonrasi
+beklenen tam satır sayısı: 2989022
+DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [3] · tablo sürümleri [(0, 'WRITE'), (1, 'WRITE'), (2, 'WRITE')]
+PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+
+## Atomik yazma kontrolü — once
+beklenen tam satır sayısı: 2989022
+DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [1] · tablo sürümleri [(0, 'WRITE'), (1, 'WRITE'), (2, 'WRITE'), (3, 'WRITE')]
+PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+
+## Atomik yazma kontrolü — sonra
+beklenen tam satır sayısı: 2989022
+DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [1] · tablo sürümleri [(0, 'WRITE'), (1, 'WRITE'), (2, 'WRITE'), (3, 'WRITE')]
+PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+

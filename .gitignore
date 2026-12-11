@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+kanit/akis/*.dur
+spark-warehouse/
+.DS_Store

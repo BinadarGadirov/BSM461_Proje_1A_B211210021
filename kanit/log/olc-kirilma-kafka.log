@@ -1,0 +1,11 @@
+  📏 [Z11-kafka] kirilma-kafka_uretici_gonderilen = 7500 olay  (üretici çıktısı; tekrarlar hariç)
+  📏 [Z11-kafka] kirilma-kafka_kafka_mesaj = 7515 mesaj  (tekrarlar dahil)
+  📏 [Z11-kafka] kirilma-kafka_kirli_atilan = 9 mesaj  (zorunlu alanı eksik/boş)
+  📏 [Z11-kafka] kirilma-kafka_tekrar = 15 mesaj  (aynı (siparis_id, olay_zamani))
+  📏 [Z11-kafka] kirilma-kafka_tekil_gecerli_beklenen = 7491 olay
+  📏 [Z11-kafka] kirilma-kafka_gec_olay_orani = 14.9913 %  (Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s)
+  📏 [Z11-kafka] kirilma-kafka_bolum_dolulugu = 0:746 1:1741 2:526 3:956 4:1287 5:2259 mesaj  (en dolu ÷ ortalama = 1.80)
+  📏 [Z11-kafka] kirilma-kafka_ciro_ciktidaki_olay = 7491 olay
+  📏 [Z11-kafka] kirilma-kafka_ciro_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım)
+  📏 [Z11-kafka] kirilma-kafka_stok_ciktidaki_olay = 7491 olay
+  📏 [Z11-kafka] kirilma-kafka_stok_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım)

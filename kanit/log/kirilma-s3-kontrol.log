@@ -1,0 +1,8 @@
+  📏 [Z11-s3] delta_okunan_satir_s3-kesintisi-sonrasi = 2989022 satır  (yazma_surumu=[3])
+  📏 [Z11-s3] parquet_okunan_satir_s3-kesintisi-sonrasi = 2989022 satır  (48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1])
+## Atomik yazma kontrolü — s3-kesintisi-sonrasi
+beklenen tam satır sayısı: 2989022
+DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [3] · tablo sürümleri [(0, 'WRITE'), (1, 'WRITE'), (2, 'WRITE')]
+PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+
+

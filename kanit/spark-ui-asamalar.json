@@ -1,0 +1,478 @@
+[
+ {
+  "stageId": 151,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   1.0,
+   2.0,
+   2.0,
+   2.0,
+   4.0
+  ],
+  "shuffle_okuma_bayt": 59548,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 150,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   5.0,
+   11.0,
+   13.0,
+   14.0,
+   15.0
+  ],
+  "shuffle_okuma_bayt": 117132,
+  "shuffle_yazma_bayt": 59548
+ },
+ {
+  "stageId": 148,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   2.0,
+   2.0,
+   2.0,
+   3.0,
+   3.0
+  ],
+  "shuffle_okuma_bayt": 117132,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 147,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 14,
+  "sure_ms_ceyrekler": [
+   166.0,
+   312.0,
+   375.0,
+   424.0,
+   471.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 117132
+ },
+ {
+  "stageId": 146,
+  "ad": "$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 145,
+  "ad": "parquet at <unknown>:0",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   16.0,
+   16.0,
+   16.0,
+   16.0,
+   16.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 144,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   1.0,
+   2.0,
+   2.0,
+   7.0,
+   8.0
+  ],
+  "shuffle_okuma_bayt": 59548,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 143,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   5.0,
+   6.0,
+   7.0,
+   7.0,
+   7.0
+  ],
+  "shuffle_okuma_bayt": 117132,
+  "shuffle_yazma_bayt": 59548
+ },
+ {
+  "stageId": 141,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   2.0,
+   3.0,
+   4.0,
+   4.0,
+   4.0
+  ],
+  "shuffle_okuma_bayt": 117132,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 140,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 14,
+  "sure_ms_ceyrekler": [
+   154.0,
+   345.0,
+   367.0,
+   383.0,
+   434.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 117132
+ },
+ {
+  "stageId": 139,
+  "ad": "$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 138,
+  "ad": "parquet at <unknown>:0",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   14.0,
+   14.0,
+   14.0,
+   14.0,
+   14.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 137,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   1.0,
+   2.0,
+   2.0,
+   3.0,
+   5.0
+  ],
+  "shuffle_okuma_bayt": 59548,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 136,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   4.0,
+   7.0,
+   8.0,
+   9.0,
+   9.0
+  ],
+  "shuffle_okuma_bayt": 117132,
+  "shuffle_yazma_bayt": 59548
+ },
+ {
+  "stageId": 134,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   2.0,
+   2.0,
+   2.0,
+   3.0,
+   3.0
+  ],
+  "shuffle_okuma_bayt": 117132,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 133,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 14,
+  "sure_ms_ceyrekler": [
+   172.0,
+   337.0,
+   365.0,
+   380.0,
+   463.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 117132
+ },
+ {
+  "stageId": 132,
+  "ad": "$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 131,
+  "ad": "parquet at NativeMethodAccessorImpl.java:0",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   18.0,
+   18.0,
+   18.0,
+   18.0,
+   18.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 130,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   1.0,
+   1.0,
+   2.0,
+   2.0,
+   2.0
+  ],
+  "shuffle_okuma_bayt": 59548,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 129,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   5.0,
+   5.0,
+   6.0,
+   7.0,
+   7.0
+  ],
+  "shuffle_okuma_bayt": 117132,
+  "shuffle_yazma_bayt": 59548
+ },
+ {
+  "stageId": 127,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 8,
+  "sure_ms_ceyrekler": [
+   2.0,
+   2.0,
+   3.0,
+   3.0,
+   5.0
+  ],
+  "shuffle_okuma_bayt": 117132,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 126,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 14,
+  "sure_ms_ceyrekler": [
+   192.0,
+   303.0,
+   329.0,
+   507.0,
+   509.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 117132
+ },
+ {
+  "stageId": 125,
+  "ad": "$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 124,
+  "ad": "parquet at NativeMethodAccessorImpl.java:0",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   14.0,
+   14.0,
+   14.0,
+   14.0,
+   14.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 123,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 200,
+  "sure_ms_ceyrekler": [
+   1.0,
+   2.0,
+   2.0,
+   4.0,
+   22.0
+  ],
+  "shuffle_okuma_bayt": 185754,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 122,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 200,
+  "sure_ms_ceyrekler": [
+   6.0,
+   10.0,
+   14.0,
+   20.0,
+   68.0
+  ],
+  "shuffle_okuma_bayt": 278296,
+  "shuffle_yazma_bayt": 185754
+ },
+ {
+  "stageId": 120,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 200,
+  "sure_ms_ceyrekler": [
+   1.0,
+   2.0,
+   3.0,
+   5.0,
+   16.0
+  ],
+  "shuffle_okuma_bayt": 278296,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 119,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 14,
+  "sure_ms_ceyrekler": [
+   185.0,
+   501.0,
+   567.0,
+   579.0,
+   589.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 278296
+ },
+ {
+  "stageId": 118,
+  "ad": "$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 117,
+  "ad": "parquet at NativeMethodAccessorImpl.java:0",
+  "gorev": 1,
+  "sure_ms_ceyrekler": [
+   13.0,
+   13.0,
+   13.0,
+   13.0,
+   13.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 116,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 200,
+  "sure_ms_ceyrekler": [
+   1.0,
+   2.0,
+   2.0,
+   6.0,
+   21.0
+  ],
+  "shuffle_okuma_bayt": 185754,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 115,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 200,
+  "sure_ms_ceyrekler": [
+   6.0,
+   15.0,
+   22.0,
+   33.0,
+   93.0
+  ],
+  "shuffle_okuma_bayt": 278296,
+  "shuffle_yazma_bayt": 185754
+ },
+ {
+  "stageId": 113,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 200,
+  "sure_ms_ceyrekler": [
+   2.0,
+   2.0,
+   3.0,
+   6.0,
+   19.0
+  ],
+  "shuffle_okuma_bayt": 278296,
+  "shuffle_yazma_bayt": 0
+ },
+ {
+  "stageId": 112,
+  "ad": "save at NativeMethodAccessorImpl.java:0",
+  "gorev": 14,
+  "sure_ms_ceyrekler": [
+   199.0,
+   411.0,
+   531.0,
+   559.0,
+   564.0
+  ],
+  "shuffle_okuma_bayt": 0,
+  "shuffle_yazma_bayt": 278296
+ }
+]

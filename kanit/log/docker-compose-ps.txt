@@ -1,0 +1,6 @@
+NAME             IMAGE                      COMMAND                  SERVICE   CREATED              STATUS                    PORTS
+bsm461-araclar   bsm461-araclar:3           "sleep infinity"         araclar   About a minute ago   Up About a minute         
+bsm461-kafka     apache/kafka:4.0.0         "/__cacert_entrypoin…"   kafka     19 hours ago         Up 23 minutes (healthy)   0.0.0.0:9092->9092/tcp, [::]:9092->9092/tcp
+bsm461-mongo     mongo:7.0                  "docker-entrypoint.s…"   mongo     19 hours ago         Up About an hour          0.0.0.0:27017->27017/tcp, [::]:27017->27017/tcp
+bsm461-s3        chrislusf/seaweedfs:4.48   "/entrypoint.sh serv…"   s3        19 hours ago         Up 19 minutes (healthy)   0.0.0.0:8333->8333/tcp, [::]:8333->8333/tcp
+bsm461-spark     bsm461-spark:grup1         "/opt/entrypoint.sh …"   spark     About a minute ago   Up About a minute         0.0.0.0:4040->4040/tcp, [::]:4040->4040/tcp

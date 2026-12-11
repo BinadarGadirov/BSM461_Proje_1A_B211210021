@@ -1,0 +1,11 @@
+  📏 [Z11-gec] gec10dk_uretici_gonderilen = 7500 olay  (üretici çıktısı; tekrarlar hariç)
+  📏 [Z11-gec] gec10dk_kafka_mesaj = 7512 mesaj  (tekrarlar dahil)
+  📏 [Z11-gec] gec10dk_kirli_atilan = 12 mesaj  (zorunlu alanı eksik/boş)
+  📏 [Z11-gec] gec10dk_tekrar = 12 mesaj  (aynı (siparis_id, olay_zamani))
+  📏 [Z11-gec] gec10dk_tekil_gecerli_beklenen = 7488 olay
+  📏 [Z11-gec] gec10dk_gec_olay_orani = 49.5726 %  (Kafka'ya varışı olay zamanından >20 s sonra · en fazla 600 s)
+  📏 [Z11-gec] gec10dk_bolum_dolulugu = 0:773 1:1789 2:499 3:961 4:1369 5:2121 mesaj  (en dolu ÷ ortalama = 1.69)
+  📏 [Z11-gec] gec10dk_ciro_ciktidaki_olay = 5327 olay
+  📏 [Z11-gec] gec10dk_ciro_sayima_girmeyen = 2161 olay  (%28.860 · (−) ise fazla sayım watermark=150 seconds)
+  📏 [Z11-gec] gec10dk_stok_ciktidaki_olay = 7488 olay
+  📏 [Z11-gec] gec10dk_stok_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım watermark=150 seconds)

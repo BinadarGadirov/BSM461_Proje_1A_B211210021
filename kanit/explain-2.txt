@@ -1,0 +1,58 @@
+# T1 — ürün özeti (Delta okuma + groupBy + orderBy)
+
+== Physical Plan ==
+AdaptiveSparkPlan (9)
++- Sort (8)
+   +- Exchange (7)
+      +- Project (6)
+         +- HashAggregate (5)
+            +- Exchange (4)
+               +- HashAggregate (3)
+                  +- Project (2)
+                     +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [8]: [urun_id#5888, adet#5891, tur#5893, kategori#5895, marka#5896, ciro#5904, maliyet_tutar#5905, tarih#5906]
+Batched: true
+Location: PreparedDeltaFileIndex [s3a://tablolar/satis/satislar]
+ReadSchema: struct<urun_id:int,adet:int,tur:string,kategori:string,marka:string,ciro:double,maliyet_tutar:double>
+
+(2) Project
+Output [7]: [urun_id#5888, adet#5891, tur#5893, kategori#5895, marka#5896, ciro#5904, maliyet_tutar#5905]
+Input [8]: [urun_id#5888, adet#5891, tur#5893, kategori#5895, marka#5896, ciro#5904, maliyet_tutar#5905, tarih#5906]
+
+(3) HashAggregate
+Input [7]: [urun_id#5888, adet#5891, tur#5893, kategori#5895, marka#5896, ciro#5904, maliyet_tutar#5905]
+Keys [3]: [urun_id#5888, kategori#5895, marka#5896]
+Functions [6]: [partial_sum(CASE WHEN (tur#5893 = satis) THEN adet#5891 ELSE 0 END), partial_sum(CASE WHEN (tur#5893 = iade) THEN adet#5891 ELSE 0 END), partial_sum(CASE WHEN (tur#5893 = stok_girisi) THEN adet#5891 ELSE 0 END), partial_sum(ciro#5904), partial_sum(maliyet_tutar#5905), partial_count(1)]
+Aggregate Attributes [6]: [sum#7145L, sum#7146L, sum#7147L, sum#7148, sum#7149, count#7150L]
+Results [9]: [urun_id#5888, kategori#5895, marka#5896, sum#7151L, sum#7152L, sum#7153L, sum#7154, sum#7155, count#7156L]
+
+(4) Exchange
+Input [9]: [urun_id#5888, kategori#5895, marka#5896, sum#7151L, sum#7152L, sum#7153L, sum#7154, sum#7155, count#7156L]
+Arguments: hashpartitioning(urun_id#5888, kategori#5895, marka#5896, 8), ENSURE_REQUIREMENTS, [plan_id=2293]
+
+(5) HashAggregate
+Input [9]: [urun_id#5888, kategori#5895, marka#5896, sum#7151L, sum#7152L, sum#7153L, sum#7154, sum#7155, count#7156L]
+Keys [3]: [urun_id#5888, kategori#5895, marka#5896]
+Functions [6]: [sum(CASE WHEN (tur#5893 = satis) THEN adet#5891 ELSE 0 END), sum(CASE WHEN (tur#5893 = iade) THEN adet#5891 ELSE 0 END), sum(CASE WHEN (tur#5893 = stok_girisi) THEN adet#5891 ELSE 0 END), sum(ciro#5904), sum(maliyet_tutar#5905), count(1)]
+Aggregate Attributes [6]: [sum(CASE WHEN (tur#5893 = satis) THEN adet#5891 ELSE 0 END)#5947L, sum(CASE WHEN (tur#5893 = iade) THEN adet#5891 ELSE 0 END)#5949L, sum(CASE WHEN (tur#5893 = stok_girisi) THEN adet#5891 ELSE 0 END)#5951L, sum(ciro#5904)#5953, sum(maliyet_tutar#5905)#5956, count(1)#5958L]
+Results [9]: [urun_id#5888, kategori#5895, marka#5896, sum(CASE WHEN (tur#5893 = satis) THEN adet#5891 ELSE 0 END)#5947L AS satis_adet#5948L, sum(CASE WHEN (tur#5893 = iade) THEN adet#5891 ELSE 0 END)#5949L AS iade_adet#5950L, sum(CASE WHEN (tur#5893 = stok_girisi) THEN adet#5891 ELSE 0 END)#5951L AS stok_giris_adet#5952L, round(sum(ciro#5904)#5953, 2) AS net_ciro#5954, round((sum(ciro#5904)#5953 - sum(maliyet_tutar#5905)#5956), 2) AS brut_kar#5957, count(1)#5958L AS olay_sayisi#5959L]
+
+(6) Project
+Output [10]: [urun_id#5888, kategori#5895, marka#5896, satis_adet#5948L, iade_adet#5950L, stok_giris_adet#5952L, net_ciro#5954, brut_kar#5957, olay_sayisi#5959L, round((cast(iade_adet#5950L as double) / cast(satis_adet#5948L as double)), 4) AS iade_orani#5970]
+Input [9]: [urun_id#5888, kategori#5895, marka#5896, satis_adet#5948L, iade_adet#5950L, stok_giris_adet#5952L, net_ciro#5954, brut_kar#5957, olay_sayisi#5959L]
+
+(7) Exchange
+Input [10]: [urun_id#5888, kategori#5895, marka#5896, satis_adet#5948L, iade_adet#5950L, stok_giris_adet#5952L, net_ciro#5954, brut_kar#5957, olay_sayisi#5959L, iade_orani#5970]
+Arguments: rangepartitioning(net_ciro#5954 DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=2297]
+
+(8) Sort
+Input [10]: [urun_id#5888, kategori#5895, marka#5896, satis_adet#5948L, iade_adet#5950L, stok_giris_adet#5952L, net_ciro#5954, brut_kar#5957, olay_sayisi#5959L, iade_orani#5970]
+Arguments: [net_ciro#5954 DESC NULLS LAST], true, 0
+
+(9) AdaptiveSparkPlan
+Output [10]: [urun_id#5888, kategori#5895, marka#5896, satis_adet#5948L, iade_adet#5950L, stok_giris_adet#5952L, net_ciro#5954, brut_kar#5957, olay_sayisi#5959L, iade_orani#5970]
+Arguments: isFinalPlan=false
+

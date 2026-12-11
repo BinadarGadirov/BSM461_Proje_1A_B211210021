@@ -1,0 +1,27 @@
+  📏 [Z3-bolum] urun_id_farkli_anahtar = 500 anahtar
+  📏 [Z3-bolum] urun_id_en_buyuk_anahtar_payi = 22.637 %  (anahtar=1)
+  📏 [Z3-bolum] urun_id_en_dolu_bolum_bolu_ortalama = 2.0768 kat  (8 bölüm, hash)
+  📏 [Z3-bolum] magaza_id_farkli_anahtar = 20 anahtar
+  📏 [Z3-bolum] magaza_id_en_buyuk_anahtar_payi = 10.7195 %  (anahtar=18)
+  📏 [Z3-bolum] magaza_id_en_dolu_bolum_bolu_ortalama = 1.7164 kat  (8 bölüm, hash)
+  📏 [Z3-bolum] tarih_farkli_anahtar = 14 anahtar
+  📏 [Z3-bolum] tarih_en_buyuk_anahtar_payi = 9.6394 %  (anahtar=2026-12-05)
+  📏 [Z3-bolum] tarih_en_dolu_bolum_bolu_ortalama = 2.0722 kat  (8 bölüm, hash)
+  📏 [Z3-bolum] siparis_id_farkli_anahtar = 2989022 anahtar
+  📏 [Z3-bolum] siparis_id_en_buyuk_anahtar_payi = 0.0 %  (anahtar=S001893911)
+  📏 [Z3-bolum] siparis_id_en_dolu_bolum_bolu_ortalama = 1.002 kat  (8 bölüm, hash)
+  📏 [Z3-bolum] urun_magaza_farkli_anahtar = 10000 anahtar
+  📏 [Z3-bolum] urun_magaza_en_buyuk_anahtar_payi = 2.4251 %  (anahtar=1-16)
+  📏 [Z3-bolum] urun_magaza_en_dolu_bolum_bolu_ortalama = 1.3275 kat  (8 bölüm, hash)
+  📏 [Z3-bolum] urun_id_tuz8_farkli_anahtar = 4000 anahtar
+  📏 [Z3-bolum] urun_id_tuz8_en_buyuk_anahtar_payi = 2.8374 %  (anahtar=1-7)
+  📏 [Z3-bolum] urun_id_tuz8_en_dolu_bolum_bolu_ortalama = 1.9164 kat  (8 bölüm, hash)
+  📏 [Z3-bolum] urun_id_tuz32_farkli_anahtar = 16000 anahtar
+  📏 [Z3-bolum] urun_id_tuz32_en_buyuk_anahtar_payi = 0.7191 %  (anahtar=1-15)
+  📏 [Z3-bolum] urun_id_tuz32_en_dolu_bolum_bolu_ortalama = 1.2206 kat  (8 bölüm, hash)
+  📏 [Z3-bolum] join_suresi_tuzsuz = 0.7296 s  (urun_id ile sort-merge join, 8 bölüm, AQE kapalı)
+  📏 [Z3-bolum] join_suresi_tuzlu = 0.9017 s  (urun_id+tuz(0..31))
+  📏 [Z3-idempotent] ciro_tekrarlar_dahil = 9846173889.0267 TL
+  📏 [Z3-idempotent] ciro_tekrarlar_ayiklanmis = 9827109401.9592 TL
+  📏 [Z3-idempotent] tekrarin_ciroya_etkisi = 0.194 %  (tekrar ayıklanmasaydı ciro bu kadar fazla görünürdü)
+  📏 [Z3-idempotent] stok_hareketi_farki = 29333 adet  (tekrarlar sayılsaydı toplam stok bu kadar yanlış olurdu)

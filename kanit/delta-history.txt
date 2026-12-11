@@ -1,0 +1,11 @@
+DESCRIBE HISTORY delta.`s3a://tablolar/satis/satislar_surumlu`
+
+sürüm 0 · 2026-12-11 12:05:20 · WRITE
+    parametreler: {'mode': 'Overwrite', 'partitionBy': '["tarih"]'}
+    metrikler:    {'numOutputRows': '2808949', 'numOutputBytes': '140711623', 'numFiles': '416'}
+sürüm 1 · 2026-12-11 12:05:23 · WRITE
+    parametreler: {'mode': 'Append', 'partitionBy': '[]'}
+    metrikler:    {'numOutputRows': '180073', 'numOutputBytes': '8582482', 'numFiles': '4'}
+sürüm 2 · 2026-12-11 12:05:32 · OPTIMIZE
+    parametreler: {'predicate': '[]', 'auto': 'false', 'zOrderBy': '[]', 'clusterBy': '[]'}
+    metrikler:    {'numRemovedBytes': '149294105', 'p50FileSize': '8083625', 'p25FileSize': '8075121', 'numAddedFiles': '14', 'minFileSize': '8062195', 'p75FileSize': '11946801', 'numDeletionVectorsRemoved': '0', 'numAddedBytes': '133303430', 'maxFileSize': '12773707', 'numRemovedFiles': '420'}
