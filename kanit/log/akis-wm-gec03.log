@@ -1,0 +1,6 @@
+12:15:57 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+12:15:57 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+AKIS_HAZIR etiket=wm-gec03 konu=satislar-wm-gec03 watermark=150 seconds pencere=5 minutes tetik=15 seconds cikti=s3a://tablolar/satis/akis/wm-gec03/
+12:17:00 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 15375 milliseconds
+AKIS_DUR_ISTENDI — durdurma dosyası görüldü, sorgular düzgünce durduruluyor
+AKIS_BITTI

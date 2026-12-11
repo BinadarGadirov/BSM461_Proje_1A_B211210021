@@ -1,0 +1,222 @@
+12:05:38 ======================================================================
+ATOMİK YAZMA DENEYİ başladı
+12:05:38 $ spark-submit is/yarim_yazma.py --hedef delta --surum 1
+12:06:24    YAZMA_BASLADI delta 1
+12:06:24    YAZMA_BITTI delta 24.0 s
+12:06:24 $ spark-submit is/yarim_yazma.py --hedef parquet --surum 1
+12:07:15    YAZMA_BASLADI parquet 1
+12:07:18    YAZMA_BITTI parquet 26.0 s
+12:07:18 $ spark-submit is/yarim_kontrol.py --etiket once
+12:08:01      📏 [Z7-atomik] delta_okunan_satir_once = 2989022 satır  (yazma_surumu=[1])
+12:08:01      📏 [Z7-atomik] parquet_okunan_satir_once = 2989022 satır  (48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1])
+12:08:01    beklenen tam satır sayısı: 2989022
+12:08:01    DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [1] · tablo sürümleri [(0, 'WRITE')]
+12:08:01    PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+12:08:01 $ spark-submit is/yarim_yazma.py --hedef delta --surum 2   → YAZMA_BASLADI + 4.0s sonra SIGINT
+12:08:28    YAZMA_BASLADI delta 2
+12:08:33    >>> SIGINT gönderildi (4.0 s sonra) — Ctrl+C ile aynı
+12:08:34    ERROR:root:Exception while sending command.
+12:08:34    RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+12:08:34    raise Py4JNetworkError(
+12:08:34    py4j.protocol.Py4JNetworkError: Error while sending or receiving
+12:08:34    ERROR:root:Exception while sending command.
+12:08:34    raise Py4JError(
+12:08:34    py4j.protocol.Py4JError: An error occurred while calling o31.sc
+12:08:34    raise Py4JNetworkError(
+12:08:34    py4j.protocol.Py4JNetworkError: Error while sending or receiving
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@6375e1f6 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 11, active threads = 10, queued tasks = 0, completed tasks = 21]
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@496fcc9d rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 5, active threads = 5, queued tasks = 0, completed tasks = 27]
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@2a141d71 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 5, active threads = 5, queued tasks = 0, completed tasks = 27]
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@6b57f6f0 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 5, active threads = 5, queued tasks = 0, completed tasks = 27]
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@28e27581 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 5, active threads = 5, queued tasks = 0, completed tasks = 27]
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@33a80f84 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 5, active threads = 5, queued tasks = 0, completed tasks = 27]
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@444406c3 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 5, active threads = 5, queued tasks = 0, completed tasks = 27]
+12:08:34    12:08:33 ERROR TaskSchedulerImpl: Exception in statusUpdate
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@5bc710fa rejected from java.util.concurrent.ThreadPoolExecutor@faaf890[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 27]
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@8f20aa1 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 4, active threads = 4, queued tasks = 0, completed tasks = 28]
+12:08:34    12:08:33 ERROR TaskSchedulerImpl: Exception in statusUpdate
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@2879e4ed rejected from java.util.concurrent.ThreadPoolExecutor@faaf890[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 27]
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@5cbdf51d rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 3, active threads = 3, queued tasks = 0, completed tasks = 29]
+12:08:34    12:08:33 ERROR TaskSchedulerImpl: Exception in statusUpdate
+12:08:34    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@4dc31392 rejected from java.util.concurrent.ThreadPoolExecutor@faaf890[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 27]
+12:08:35    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@24cab9dc rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Shutting down, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 30]
+12:08:35    12:08:33 ERROR TaskSchedulerImpl: Exception in statusUpdate
+12:08:35    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@29c29f8 rejected from java.util.concurrent.ThreadPoolExecutor@faaf890[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 27]
+12:08:35    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@6de00b7 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 32]
+12:08:35    12:08:33 ERROR TaskSchedulerImpl: Exception in statusUpdate
+12:08:35    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@b23e680 rejected from java.util.concurrent.ThreadPoolExecutor@faaf890[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 27]
+12:08:35    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.executor.Executor$TaskRunner@30099039 rejected from java.util.concurrent.ThreadPoolExecutor@5af63fca[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 32]
+12:08:35    işin çıkış kodu: 130
+12:08:35 $ spark-submit is/yarim_yazma.py --hedef parquet --surum 2   → YAZMA_BASLADI + 4.0s sonra SIGINT
+12:08:59    YAZMA_BASLADI parquet 2
+12:09:03    >>> SIGINT gönderildi (4.0 s sonra) — Ctrl+C ile aynı
+12:09:04    ERROR:root:Exception while sending command.
+12:09:04    RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+12:09:04    raise Py4JNetworkError(
+12:09:04    py4j.protocol.Py4JNetworkError: Error while sending or receiving
+12:09:04    ERROR:root:Exception while sending command.
+12:09:04    raise Py4JError(
+12:09:04    py4j.protocol.Py4JError: An error occurred while calling o31.sc
+12:09:04    raise Py4JNetworkError(
+12:09:04    py4j.protocol.Py4JNetworkError: Error while sending or receiving
+12:09:04    py4j.protocol.Py4JError: An error occurred while calling o50.parquet
+12:09:04    java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/29/shuffle_0_3_0.data,offset=0,length=1302]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    Caused by: java.io.FileNotFoundException: /tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/29/shuffle_0_3_0.data (No such file or directory)
+12:09:04    java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=4063,length=247]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    Caused by: java.io.FileNotFoundException: /tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data (No such file or directory)
+12:09:04    java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=2847,length=247]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    Caused by: java.io.FileNotFoundException: /tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data (No such file or directory)
+12:09:04    java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=8778,length=847]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    Caused by: java.io.FileNotFoundException: /tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data (No such file or directory)
+12:09:04    java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=5155,length=1047]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    Caused by: java.io.FileNotFoundException: /tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data (No such file or directory)
+12:09:04    java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/29/shuffle_0_3_0.data,offset=2164,length=852]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    Caused by: java.io.FileNotFoundException: /tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/29/shuffle_0_3_0.data (No such file or directory)
+12:09:04    java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=4310,length=845]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    Caused by: java.io.FileNotFoundException: /tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data (No such file or directory)
+12:09:04    12:09:03 WARN BlockManager: Putting block rdd_14_17 failed due to exception org.apache.spark.shuffle.FetchFailedException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=5155,length=1047].
+12:09:04    12:09:03 WARN BlockManager: Putting block rdd_14_14 failed due to exception org.apache.spark.shuffle.FetchFailedException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=4063,length=247].
+12:09:04    12:09:03 WARN BlockManager: Putting block rdd_14_13 failed due to exception org.apache.spark.shuffle.FetchFailedException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/29/shuffle_0_3_0.data,offset=2164,length=852].
+12:09:04    12:09:03 WARN BlockManager: Putting block rdd_14_25 failed due to exception org.apache.spark.shuffle.FetchFailedException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=8778,length=847].
+12:09:04    12:09:03 WARN BlockManager: Putting block rdd_14_9 failed due to exception org.apache.spark.shuffle.FetchFailedException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=2847,length=247].
+12:09:04    12:09:03 WARN BlockManager: Putting block rdd_14_15 failed due to exception org.apache.spark.shuffle.FetchFailedException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/36/shuffle_0_2_0.data,offset=4310,length=845].
+12:09:04    12:09:03 WARN BlockManager: Putting block rdd_14_1 failed due to exception org.apache.spark.shuffle.FetchFailedException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-ee6e29c3-a9ba-4618-8633-c4321846f24c/29/shuffle_0_3_0.data,offset=0,length=1302].
+12:09:04    12:09:03 ERROR TaskContextImpl: Error in TaskCompletionListener
+12:09:04    org.apache.spark.SparkException: Block broadcast_5 does not exist
+12:09:04    at org.apache.spark.errors.SparkCoreErrors$.blockDoesNotExistError(SparkCoreErrors.scala:318) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.blockManager()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+12:09:04    at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.blockManager()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+12:09:04    at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.blockManager()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+12:09:04    at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.blockManager()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+12:09:04    at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.blockManager()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+12:09:04    at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.blockManager()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+12:09:04    at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    java.lang.NullPointerException: Cannot invoke "org.apache.spark.SparkEnv.blockManager()" because the return value of "org.apache.spark.SparkEnv$.get()" is null
+12:09:04    at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1375) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+12:09:04    12:09:04 WARN Executor: task 1.0 in stage 3.0 (TID 4) encountered a org.apache.spark.shuffle.FetchFailedException and failed, but the org.apache.spark.shuffle.FetchFailedException was hidden by another exception.  Spark is handling this like a fetch failure and ignoring the other exception: org.apac
+12:09:04    12:09:04 WARN Executor: task 13.0 in stage 3.0 (TID 8) encountered a org.apache.spark.shuffle.FetchFailedException and failed, but the org.apache.spark.shuffle.FetchFailedException was hidden by another exception.  Spark is handling this like a fetch failure and ignoring the other exception: org.apa
+12:09:04    12:09:04 WARN Executor: task 14.0 in stage 3.0 (TID 9) encountered a org.apache.spark.shuffle.FetchFailedException and failed, but the org.apache.spark.shuffle.FetchFailedException was hidden by another exception.  Spark is handling this like a fetch failure and ignoring the other exception: org.apa
+12:09:04    12:09:04 WARN Executor: task 15.0 in stage 3.0 (TID 10) encountered a org.apache.spark.shuffle.FetchFailedException and failed, but the org.apache.spark.shuffle.FetchFailedException was hidden by another exception.  Spark is handling this like a fetch failure and ignoring the other exception: org.ap
+12:09:04    12:09:04 WARN Executor: task 25.0 in stage 3.0 (TID 15) encountered a org.apache.spark.shuffle.FetchFailedException and failed, but the org.apache.spark.shuffle.FetchFailedException was hidden by another exception.  Spark is handling this like a fetch failure and ignoring the other exception: org.ap
+12:09:04    12:09:04 WARN Executor: task 17.0 in stage 3.0 (TID 11) encountered a org.apache.spark.shuffle.FetchFailedException and failed, but the org.apache.spark.shuffle.FetchFailedException was hidden by another exception.  Spark is handling this like a fetch failure and ignoring the other exception: org.ap
+12:09:04    12:09:04 WARN Executor: task 9.0 in stage 3.0 (TID 7) encountered a org.apache.spark.shuffle.FetchFailedException and failed, but the org.apache.spark.shuffle.FetchFailedException was hidden by another exception.  Spark is handling this like a fetch failure and ignoring the other exception: org.apac
+12:09:04    işin çıkış kodu: 130
+12:09:04 $ spark-submit is/yarim_kontrol.py --etiket sonra
+12:09:40      📏 [Z7-atomik] delta_okunan_satir_sonra = 2989022 satır  (yazma_surumu=[1])
+12:09:42      📏 [Z7-atomik] parquet_okunan_satir_sonra = 2989022 satır  (48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1])
+12:09:42    beklenen tam satır sayısı: 2989022
+12:09:42    DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [1] · tablo sürümleri [(0, 'WRITE')]
+12:09:42    PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+12:09:42 ATOMİK YAZMA DENEYİ bitti
+14:42:16 ======================================================================
+ATOMİK YAZMA DENEYİ başladı
+14:42:16 $ spark-submit is/yarim_yazma.py --hedef delta --surum 1
+14:43:18    YAZMA_BASLADI delta 1
+14:43:18    YAZMA_BITTI delta 34.5 s
+14:43:18 $ spark-submit is/yarim_yazma.py --hedef parquet --surum 1
+14:44:38    YAZMA_BASLADI parquet 1
+14:44:38    YAZMA_BITTI parquet 49.5 s
+14:44:38 $ spark-submit is/yarim_kontrol.py --etiket once
+14:45:45      📏 [Z7-atomik] delta_okunan_satir_once = 2989022 satır  (yazma_surumu=[1])
+14:45:45      📏 [Z7-atomik] parquet_okunan_satir_once = 2989022 satır  (48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1])
+14:45:45    beklenen tam satır sayısı: 2989022
+14:45:45    DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [1] · tablo sürümleri [(0, 'WRITE'), (1, 'WRITE'), (2, 'WRITE'), (3, 'WRITE')]
+14:45:45    PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+14:45:45 $ spark-submit is/yarim_yazma.py --hedef delta --surum 2   → YAZMA_BASLADI + 15.0s sonra SIGINT
+14:46:18    YAZMA_BASLADI delta 2
+14:46:34    >>> SIGINT gönderildi (15.0 s sonra) — Ctrl+C ile aynı
+14:46:40    ERROR:root:Exception while sending command.
+14:46:40    RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+14:46:40    raise Py4JNetworkError(
+14:46:40    py4j.protocol.Py4JNetworkError: Error while sending or receiving
+14:46:40    ERROR:root:Exception while sending command.
+14:46:40    raise Py4JError(
+14:46:40    py4j.protocol.Py4JError: An error occurred while calling o31.sc
+14:46:40    raise Py4JNetworkError(
+14:46:40    py4j.protocol.Py4JNetworkError: Error while sending or receiving
+14:46:40    py4j.protocol.Py4JError: An error occurred while calling o51.save
+14:46:40    14:46:34 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:46:40    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@30c8ef04 rejected from java.util.concurrent.ThreadPoolExecutor@59f478ae[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 167]
+14:46:40    14:46:35 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:46:40    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@48140625 rejected from java.util.concurrent.ThreadPoolExecutor@59f478ae[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 167]
+14:46:40    14:46:35 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:46:40    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@5d8fe81 rejected from java.util.concurrent.ThreadPoolExecutor@59f478ae[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 167]
+14:46:40    14:46:35 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:46:40    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@28e27581 rejected from java.util.concurrent.ThreadPoolExecutor@59f478ae[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 167]
+14:46:40    14:46:35 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:46:40    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@3a38bb35 rejected from java.util.concurrent.ThreadPoolExecutor@59f478ae[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 167]
+14:46:40    14:46:36 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:46:40    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@7713c1e8 rejected from java.util.concurrent.ThreadPoolExecutor@59f478ae[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 167]
+14:46:40    14:46:37 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:46:40    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@49e22d84 rejected from java.util.concurrent.ThreadPoolExecutor@59f478ae[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 167]
+14:46:40    java.io.FileNotFoundException: /tmp/blockmgr-8a8fc462-8893-4340-9833-79fee1c2d193/38/shuffle_4_165_0.checksum.ADLER32.978da70e-843e-4dd3-8480-f53bfcd3e8b8 (No such file or directory)
+14:46:40    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+14:46:40    at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61) [spark-common-utils_2.12-3.5.3.jar:3.5.3]
+14:46:40    14:46:38 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:46:40    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@780a7f7d rejected from java.util.concurrent.ThreadPoolExecutor@59f478ae[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 167]
+14:46:40    14:46:39 ERROR Executor: Exception in task 4.0 in stage 16.0 (TID 168): /tmp/blockmgr-8a8fc462-8893-4340-9833-79fee1c2d193/37/shuffle_4_168_0.index.41924708-a47b-413b-99a3-ace7a6196eef (No such file or directory)
+14:46:40    14:46:39 ERROR Executor: Exception in task 3.0 in stage 16.0 (TID 167): /tmp/blockmgr-8a8fc462-8893-4340-9833-79fee1c2d193/0a/shuffle_4_167_0.index.f9bfb7b6-d237-4401-8ce7-82c2de93e369 (No such file or directory)
+14:46:40    14:46:39 ERROR Executor: Exception in task 9.0 in stage 16.0 (TID 173): /tmp/blockmgr-8a8fc462-8893-4340-9833-79fee1c2d193/11/shuffle_4_173_0.index.513b4e27-cb6d-4303-bb18-43a244c0c0a9 (No such file or directory)
+14:46:40    işin çıkış kodu: 130
+14:46:40 $ spark-submit is/yarim_yazma.py --hedef parquet --surum 2   → YAZMA_BASLADI + 15.0s sonra SIGINT
+14:47:11    YAZMA_BASLADI parquet 2
+14:47:27    >>> SIGINT gönderildi (15.0 s sonra) — Ctrl+C ile aynı
+14:47:30    ERROR:root:Exception while sending command.
+14:47:30    RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+14:47:30    raise Py4JNetworkError(
+14:47:30    py4j.protocol.Py4JNetworkError: Error while sending or receiving
+14:47:30    ERROR:root:Exception while sending command.
+14:47:30    raise Py4JError(
+14:47:30    py4j.protocol.Py4JError: An error occurred while calling o31.sc
+14:47:30    raise Py4JNetworkError(
+14:47:30    py4j.protocol.Py4JNetworkError: Error while sending or receiving
+14:47:30    py4j.protocol.Py4JError: An error occurred while calling o50.parquet
+14:47:30    14:47:27 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:47:30    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@75dd33c9 rejected from java.util.concurrent.ThreadPoolExecutor@5bf28445[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 116]
+14:47:30    14:47:27 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:47:30    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@47282e9c rejected from java.util.concurrent.ThreadPoolExecutor@5bf28445[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 116]
+14:47:30    14:47:27 ERROR TaskSchedulerImpl: Exception in statusUpdate
+14:47:30    java.util.concurrent.RejectedExecutionException: Task org.apache.spark.scheduler.TaskResultGetter$$anon$3@8ac37e5 rejected from java.util.concurrent.ThreadPoolExecutor@5bf28445[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 116]
+14:47:30    işin çıkış kodu: 130
+14:47:30 $ spark-submit is/yarim_kontrol.py --etiket sonra
+14:48:15      📏 [Z7-atomik] delta_okunan_satir_sonra = 2989022 satır  (yazma_surumu=[1])
+14:48:15      📏 [Z7-atomik] parquet_okunan_satir_sonra = 2989022 satır  (48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1])
+14:48:15    beklenen tam satır sayısı: 2989022
+14:48:15    DELTA  : 2989022 satır · içindeki yazma_surumu değerleri [1] · tablo sürümleri [(0, 'WRITE'), (1, 'WRITE'), (2, 'WRITE'), (3, 'WRITE')]
+14:48:15    PARQUET: 2989022 satır · 48 parquet dosyası · _temporary altında 0 dosya · _SUCCESS var · yazma_surumu [1]
+14:48:15 ATOMİK YAZMA DENEYİ bitti

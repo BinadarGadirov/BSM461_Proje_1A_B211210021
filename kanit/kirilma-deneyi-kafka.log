@@ -1,0 +1,50 @@
+﻿KIRILMA DENEYİ — Kafka düğümü durdurulur (12/11/2026 16:07:05)
+16:09:13 docker compose stop kafka
+16:10:01 docker compose start kafka
+16:10:41 kafka sağlıklı: True
+
+── üretici günlüğü ──
+%6|1796994555.059|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Disconnected (after 41449ms in state UP)
+%3|1796994555.642|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.3:29092 failed: Connection refused (after 4ms in state CONNECT)
+%3|1796994555.934|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.3:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+%3|1796994564.044|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7143ms in state CONNECT)
+%3|1796994593.103|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7138ms in state CONNECT, 4 identical error(s) suppressed)
+%3|1796994614.189|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.3:29092 failed: Connection refused (after 1ms in state CONNECT)
+→ Kafka 'satislar-kirilma-kafka' · acks=all · idempotent=açık
+→ Kafka 'satislar-kirilma-kafka' konusuna saniyede ~50 olay · geç oranı 0.15 (en fazla 2 dk) · Ctrl+C ile dur
+  500 olay gönderildi
+  1.000 olay gönderildi
+  1.500 olay gönderildi
+  2.000 olay gönderildi
+  2.500 olay gönderildi
+  3.000 olay gönderildi
+  3.500 olay gönderildi
+  4.000 olay gönderildi
+  4.500 olay gönderildi
+  5.000 olay gönderildi
+  5.500 olay gönderildi
+  6.000 olay gönderildi
+  6.500 olay gönderildi
+  7.000 olay gönderildi
+✓ toplam 7.500 olay
+
+── akış işi günlüğü (uyarı/hata satırları) ──
+13:08:03 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+13:08:04 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+AKIS_HAZIR etiket=kirilma-kafka konu=satislar-kirilma-kafka watermark=150 seconds pencere=5 minutes tetik=15 seconds cikti=s3a://tablolar/satis/akis/kirilma-kafka/
+13:09:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 15625 milliseconds
+13:09:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 15812 milliseconds
+13:10:15 WARN KafkaOffsetReaderAdmin: Error in attempt 1 getting Kafka offsets: 
+java.util.concurrent.ExecutionException: org.apache.kafka.common.errors.TimeoutException: Timed out waiting for a node assignment. Call: describeTopics
+Caused by: org.apache.kafka.common.errors.TimeoutException: Timed out waiting for a node assignment. Call: describeTopics
+13:10:15 WARN KafkaOffsetReaderAdmin: Error in attempt 1 getting Kafka offsets: 
+java.util.concurrent.ExecutionException: org.apache.kafka.common.errors.TimeoutException: Timed out waiting for a node assignment. Call: describeTopics
+Caused by: org.apache.kafka.common.errors.TimeoutException: Timed out waiting for a node assignment. Call: describeTopics
+13:10:41 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 86208 milliseconds
+13:10:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 86308 milliseconds
+13:10:58 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 16286 milliseconds
+13:11:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 15246 milliseconds
+13:11:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 15877 milliseconds
+13:11:28 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 16499 milliseconds
+AKIS_DUR_ISTENDI — durdurma dosyası görüldü, sorgular düzgünce durduruluyor
+AKIS_BITTI

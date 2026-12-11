@@ -1,0 +1,476 @@
+zaman,adim,olcum,deger,birim,tekrar,aciklama,makine
+2026-12-11T11:35:05,Z5-toplu,ham_satir_sayisi,3000001,satır,1,JSON satırı (tekrarlar dahil),d435e8ccaaeb
+2026-12-11T11:35:06,Z5-toplu,ham_dosya_sayisi,14,dosya,1,,d435e8ccaaeb
+2026-12-11T11:35:06,Z5-toplu,ham_json_boyutu,462495174,bayt,1,,d435e8ccaaeb
+2026-12-11T11:35:07,Z1-olcek,olay_basina_ortalama_bayt,154.165,bayt/olay,1,ham JSONL toplam bayt ÷ satır,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,bos_adet,471,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,bos_birim_fiyat,526,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,bos_magaza_id,519,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,bos_siparis_id,515,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,bos_tur,518,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,bos_urun_id,507,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,eksik_adet,511,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,eksik_birim_fiyat,503,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,eksik_magaza_id,518,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,eksik_siparis_id,484,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,eksik_tur,502,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,eksik_urun_id,505,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,eksik_alanli_kayit_toplam,3023,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:15,Z10-kirli,bos_degerli_kayit_toplam,3056,kayıt,1,,d435e8ccaaeb
+2026-12-11T11:35:24,Z10-kirli,urun_basina_farkli_fiyat_sayisi_en_fazla,1,fiyat,1,1 ise fiyat ürüne bağlı sabit → boş fiyat güvenle doldurulabilir,d435e8ccaaeb
+2026-12-11T11:35:59,Z10-kirli,fiyati_duzeltilen_kayit,1029,kayıt,1,birim_fiyat ürünün bilinen fiyatıyla dolduruldu,d435e8ccaaeb
+2026-12-11T11:35:59,Z10-kirli,karantinaya_alinan_kayit,5050,kayıt,1,zorunlu alan eksik/boş,d435e8ccaaeb
+2026-12-11T11:36:34,Z10-kirli,ayiklanan_tekrar_olay,5929,kayıt,1,"aynı (siparis_id, olay_zamani)",d435e8ccaaeb
+2026-12-11T11:36:34,Z10-kirli,ayni_id_farkli_icerik,0,siparis_id,1,0 ise tekrarlar birebir aynı satır → atmak bilgi kaybettirmez,d435e8ccaaeb
+2026-12-11T11:36:34,Z5-toplu,temiz_olay_sayisi,2989022,olay,1,,d435e8ccaaeb
+2026-12-11T11:37:06,Z5-toplu,parquet_yazma_suresi,30.0159,s,1,,d435e8ccaaeb
+2026-12-11T11:37:06,Z4-dosya,islenmis_parquet_dosya_sayisi,14,dosya,1,repartition(tarih) sonrası,d435e8ccaaeb
+2026-12-11T11:37:06,Z4-dosya,islenmis_parquet_ortalama_dosya,9.2948,MB,1,,d435e8ccaaeb
+2026-12-11T11:37:35,Z5-toplu,delta_yazma_suresi,29.0086,s,1,,d435e8ccaaeb
+2026-12-11T11:37:39,Z5-toplu,T2_sorgu_suresi,3.5122,s,1,1960 satır sonuç,d435e8ccaaeb
+2026-12-11T11:37:46,Z5-toplu,T1_sorgu_suresi,2.5369,s,1,,d435e8ccaaeb
+2026-12-11T11:46:51,Z5-toplu,ham_satir_sayisi,3000001,satır,1,JSON satırı (tekrarlar dahil),f25c1b06af83
+2026-12-11T11:46:51,Z5-toplu,ham_dosya_sayisi,14,dosya,1,,f25c1b06af83
+2026-12-11T11:46:51,Z5-toplu,ham_json_boyutu,462495174,bayt,1,,f25c1b06af83
+2026-12-11T11:46:51,Z1-olcek,olay_basina_ortalama_bayt,154.165,bayt/olay,1,ham JSONL toplam bayt ÷ satır,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,bos_adet,471,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,bos_birim_fiyat,526,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,bos_magaza_id,519,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,bos_siparis_id,515,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,bos_tur,518,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,bos_urun_id,507,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,eksik_adet,511,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,eksik_birim_fiyat,503,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,eksik_magaza_id,518,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,eksik_siparis_id,484,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,eksik_tur,502,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,eksik_urun_id,505,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,eksik_alanli_kayit_toplam,3023,kayıt,1,,f25c1b06af83
+2026-12-11T11:46:59,Z10-kirli,bos_degerli_kayit_toplam,3056,kayıt,1,,f25c1b06af83
+2026-12-11T11:47:04,Z10-kirli,urun_basina_farkli_fiyat_sayisi_en_fazla,1,fiyat,1,1 ise fiyat ürüne bağlı sabit → boş fiyat güvenle doldurulabilir,f25c1b06af83
+2026-12-11T11:47:15,Z10-kirli,fiyati_duzeltilen_kayit,1029,kayıt,1,birim_fiyat ürünün bilinen fiyatıyla dolduruldu,f25c1b06af83
+2026-12-11T11:47:15,Z10-kirli,karantinaya_alinan_kayit,5050,kayıt,1,zorunlu alan eksik/boş,f25c1b06af83
+2026-12-11T11:47:45,Z10-kirli,ayiklanan_tekrar_olay,5929,kayıt,1,"aynı (siparis_id, olay_zamani)",f25c1b06af83
+2026-12-11T11:47:49,Z10-kirli,ayni_id_farkli_icerik,0,siparis_id,1,0 ise tekrarlar birebir aynı satır → atmak bilgi kaybettirmez,f25c1b06af83
+2026-12-11T11:47:49,Z5-toplu,temiz_olay_sayisi,2989022,olay,1,,f25c1b06af83
+2026-12-11T11:48:18,Z5-toplu,parquet_yazma_suresi,27.0161,s,1,,f25c1b06af83
+2026-12-11T11:48:18,Z4-dosya,islenmis_parquet_dosya_sayisi,14,dosya,1,repartition(tarih) sonrası,f25c1b06af83
+2026-12-11T11:48:18,Z4-dosya,islenmis_parquet_ortalama_dosya,9.2948,MB,1,,f25c1b06af83
+2026-12-11T11:49:14,Z2-bicim,json_okuma_sema_cikarimli,5.3659,s,3,read.json(HAM).count() — şema çıkarımı + okuma,f25c1b06af83
+2026-12-11T11:49:18,Z2-bicim,json_okuma_sema_elle,1.468,s,3,read.schema(SEMA).json(HAM).count(),f25c1b06af83
+2026-12-11T11:49:18,Z2-bicim,boyut_json,462.4952,MB,1,"14 dosya, ham JSONL",f25c1b06af83
+2026-12-11T11:49:28,Z2-bicim,sorgu_suresi_json,2.1639,s,3,mağaza başına satış cirosu,f25c1b06af83
+2026-12-11T11:49:42,Z2-bicim,boyut_parquet_snappy,59.0866,MB,1,14 dosya · JSON'un %12.8'i,f25c1b06af83
+2026-12-11T11:49:42,Z2-bicim,yazma_suresi_parquet_snappy,9.0358,s,1,,f25c1b06af83
+2026-12-11T11:49:42,Z2-bicim,sorgu_suresi_parquet_snappy,0.5022,s,3,aynı sorgu · JSON'dan 4.3 kat hızlı,f25c1b06af83
+2026-12-11T11:49:42,Z2-bicim,tam_okuma_suresi_parquet_snappy,0.563,s,3,7 sütunun hepsi (noop yazıcı),f25c1b06af83
+2026-12-11T11:49:53,Z2-bicim,boyut_parquet_zstd,39.0839,MB,1,14 dosya · JSON'un %8.5'i,f25c1b06af83
+2026-12-11T11:49:53,Z2-bicim,yazma_suresi_parquet_zstd,6.9741,s,1,,f25c1b06af83
+2026-12-11T11:49:53,Z2-bicim,sorgu_suresi_parquet_zstd,0.41,s,3,aynı sorgu · JSON'dan 5.3 kat hızlı,f25c1b06af83
+2026-12-11T11:49:53,Z2-bicim,tam_okuma_suresi_parquet_zstd,0.4464,s,3,7 sütunun hepsi (noop yazıcı),f25c1b06af83
+2026-12-11T11:50:03,Z2-bicim,boyut_parquet_gzip,37.7144,MB,1,14 dosya · JSON'un %8.2'i,f25c1b06af83
+2026-12-11T11:50:03,Z2-bicim,yazma_suresi_parquet_gzip,6.8123,s,1,,f25c1b06af83
+2026-12-11T11:50:03,Z2-bicim,sorgu_suresi_parquet_gzip,0.4026,s,3,aynı sorgu · JSON'dan 5.4 kat hızlı,f25c1b06af83
+2026-12-11T11:50:03,Z2-bicim,tam_okuma_suresi_parquet_gzip,0.4176,s,3,7 sütunun hepsi (noop yazıcı),f25c1b06af83
+2026-12-11T11:52:21,Z5-toplu,ham_satir_sayisi,3000001,satır,1,JSON satırı (tekrarlar dahil),27ca42e5c668
+2026-12-11T11:52:21,Z5-toplu,ham_dosya_sayisi,14,dosya,1,,27ca42e5c668
+2026-12-11T11:52:21,Z5-toplu,ham_json_boyutu,462495174,bayt,1,,27ca42e5c668
+2026-12-11T11:52:21,Z1-olcek,olay_basina_ortalama_bayt,154.165,bayt/olay,1,ham JSONL toplam bayt ÷ satır,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,bos_adet,471,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,bos_birim_fiyat,526,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,bos_magaza_id,519,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,bos_siparis_id,515,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,bos_tur,518,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,bos_urun_id,507,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,eksik_adet,511,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,eksik_birim_fiyat,503,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,eksik_magaza_id,518,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,eksik_siparis_id,484,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,eksik_tur,502,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,eksik_urun_id,505,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,eksik_alanli_kayit_toplam,3023,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:24,Z10-kirli,bos_degerli_kayit_toplam,3056,kayıt,1,,27ca42e5c668
+2026-12-11T11:52:30,Z10-kirli,urun_basina_farkli_fiyat_sayisi_en_fazla,1,fiyat,1,1 ise fiyat ürüne bağlı sabit → boş fiyat güvenle doldurulabilir,27ca42e5c668
+2026-12-11T11:52:39,Z10-kirli,fiyati_duzeltilen_kayit,1029,kayıt,1,birim_fiyat ürünün bilinen fiyatıyla dolduruldu,27ca42e5c668
+2026-12-11T11:52:39,Z10-kirli,karantinaya_alinan_kayit,5050,kayıt,1,zorunlu alan eksik/boş,27ca42e5c668
+2026-12-11T11:53:05,Z10-kirli,ayiklanan_tekrar_olay,5929,kayıt,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T11:53:05,Z10-kirli,ayni_id_farkli_icerik,0,siparis_id,1,0 ise tekrarlar birebir aynı satır → atmak bilgi kaybettirmez,27ca42e5c668
+2026-12-11T11:53:05,Z5-toplu,temiz_olay_sayisi,2989022,olay,1,,27ca42e5c668
+2026-12-11T11:53:31,Z5-toplu,parquet_yazma_suresi,25.5913,s,1,,27ca42e5c668
+2026-12-11T11:53:31,Z4-dosya,islenmis_parquet_dosya_sayisi,14,dosya,1,repartition(tarih) sonrası,27ca42e5c668
+2026-12-11T11:53:31,Z4-dosya,islenmis_parquet_ortalama_dosya,9.32,MB,1,,27ca42e5c668
+2026-12-11T11:53:49,Z5-toplu,delta_yazma_suresi,17.9384,s,1,,27ca42e5c668
+2026-12-11T11:53:51,Z5-toplu,T2_sorgu_suresi,1.2989,s,1,1960 satır sonuç,27ca42e5c668
+2026-12-11T11:53:53,Z5-toplu,T1_sorgu_suresi,1.029,s,1,,27ca42e5c668
+2026-12-11T11:54:31,T1,en_cok_ciro_getiren_urun,1,urun_id,1,net ciro 2887804634 TL · kategori spor,27ca42e5c668
+2026-12-11T11:54:32,T2,m2_basina_en_verimli_magaza,9,magaza_id,1,927194 TL/m² · Bursa,27ca42e5c668
+2026-12-11T11:54:33,T-stok,toplu_sonunda_kritik_urun,0,ürün,1,stok < 25,27ca42e5c668
+2026-12-11T11:54:33,T-stok,toplu_sonunda_negatif_stok,0,ürün,1,,27ca42e5c668
+2026-12-11T11:54:33,Z5-toplu,toplam_is_suresi,138.3212,s,1,,27ca42e5c668
+2026-12-11T11:55:05,Z2-bicim,json_okuma_sema_cikarimli,5.4467,s,3,read.json(HAM).count() — şema çıkarımı + okuma,27ca42e5c668
+2026-12-11T11:55:09,Z2-bicim,json_okuma_sema_elle,1.2022,s,3,read.schema(SEMA).json(HAM).count(),27ca42e5c668
+2026-12-11T11:55:09,Z2-bicim,boyut_json,462.4952,MB,1,"14 dosya, ham JSONL",27ca42e5c668
+2026-12-11T11:55:19,Z2-bicim,sorgu_suresi_json,2.2109,s,3,mağaza başına satış cirosu,27ca42e5c668
+2026-12-11T11:55:35,Z2-bicim,boyut_parquet_snappy,59.0866,MB,1,14 dosya · JSON'un %12.8'i,27ca42e5c668
+2026-12-11T11:55:35,Z2-bicim,yazma_suresi_parquet_snappy,10.3575,s,1,,27ca42e5c668
+2026-12-11T11:55:35,Z2-bicim,sorgu_suresi_parquet_snappy,0.4272,s,3,aynı sorgu · JSON'dan 5.2 kat hızlı,27ca42e5c668
+2026-12-11T11:55:35,Z2-bicim,tam_okuma_suresi_parquet_snappy,0.4481,s,3,7 sütunun hepsi (noop yazıcı),27ca42e5c668
+2026-12-11T11:55:47,Z2-bicim,boyut_parquet_zstd,39.0839,MB,1,14 dosya · JSON'un %8.5'i,27ca42e5c668
+2026-12-11T11:55:47,Z2-bicim,yazma_suresi_parquet_zstd,8.7091,s,1,,27ca42e5c668
+2026-12-11T11:55:47,Z2-bicim,sorgu_suresi_parquet_zstd,0.4143,s,3,aynı sorgu · JSON'dan 5.3 kat hızlı,27ca42e5c668
+2026-12-11T11:55:47,Z2-bicim,tam_okuma_suresi_parquet_zstd,0.3741,s,3,7 sütunun hepsi (noop yazıcı),27ca42e5c668
+2026-12-11T11:55:57,Z2-bicim,boyut_parquet_gzip,37.7144,MB,1,14 dosya · JSON'un %8.2'i,27ca42e5c668
+2026-12-11T11:55:57,Z2-bicim,yazma_suresi_parquet_gzip,6.4291,s,1,,27ca42e5c668
+2026-12-11T11:55:57,Z2-bicim,sorgu_suresi_parquet_gzip,0.5917,s,3,aynı sorgu · JSON'dan 3.7 kat hızlı,27ca42e5c668
+2026-12-11T11:55:57,Z2-bicim,tam_okuma_suresi_parquet_gzip,0.4018,s,3,7 sütunun hepsi (noop yazıcı),27ca42e5c668
+2026-12-11T11:58:42,Z4-dosya,kucuk_dosya_yazma_suresi,164.6942,s,1,repartition(200)+partitionBy(tarih),27ca42e5c668
+2026-12-11T11:58:43,Z4-dosya,birlesik_14_dosya_sayisi,14,dosya,1,,27ca42e5c668
+2026-12-11T11:58:43,Z4-dosya,birlesik_14_ortalama_dosya_boyutu,9319.9791,KB,1,,27ca42e5c668
+2026-12-11T11:58:43,Z4-dosya,birlesik_14_listeleme_suresi,0.0218,s,3,S3 özyinelemeli listeleme,27ca42e5c668
+2026-12-11T11:58:43,Z4-dosya,birlesik_14_okuma_toplama_suresi,0.3578,s,3,sum(ciro),27ca42e5c668
+2026-12-11T11:59:12,Z4-dosya,kucuk_200x14_dosya_sayisi,2800,dosya,1,,27ca42e5c668
+2026-12-11T11:59:12,Z4-dosya,kucuk_200x14_ortalama_dosya_boyutu,62.8799,KB,1,,27ca42e5c668
+2026-12-11T11:59:12,Z4-dosya,kucuk_200x14_listeleme_suresi,1.4336,s,3,S3 özyinelemeli listeleme,27ca42e5c668
+2026-12-11T11:59:12,Z4-dosya,kucuk_200x14_okuma_toplama_suresi,5.4929,s,3,sum(ciro),27ca42e5c668
+2026-12-11T12:00:03,Z3-bolum,urun_id_farkli_anahtar,500,anahtar,1,,27ca42e5c668
+2026-12-11T12:00:03,Z3-bolum,urun_id_en_buyuk_anahtar_payi,22.637,%,1,anahtar=1,27ca42e5c668
+2026-12-11T12:00:03,Z3-bolum,urun_id_en_dolu_bolum_bolu_ortalama,2.0768,kat,1,"8 bölüm, hash",27ca42e5c668
+2026-12-11T12:00:04,Z3-bolum,magaza_id_farkli_anahtar,20,anahtar,1,,27ca42e5c668
+2026-12-11T12:00:04,Z3-bolum,magaza_id_en_buyuk_anahtar_payi,10.7195,%,1,anahtar=18,27ca42e5c668
+2026-12-11T12:00:04,Z3-bolum,magaza_id_en_dolu_bolum_bolu_ortalama,1.7164,kat,1,"8 bölüm, hash",27ca42e5c668
+2026-12-11T12:00:05,Z3-bolum,tarih_farkli_anahtar,14,anahtar,1,,27ca42e5c668
+2026-12-11T12:00:05,Z3-bolum,tarih_en_buyuk_anahtar_payi,9.6394,%,1,anahtar=2026-12-05,27ca42e5c668
+2026-12-11T12:00:05,Z3-bolum,tarih_en_dolu_bolum_bolu_ortalama,2.0722,kat,1,"8 bölüm, hash",27ca42e5c668
+2026-12-11T12:00:09,Z3-bolum,siparis_id_farkli_anahtar,2989022,anahtar,1,,27ca42e5c668
+2026-12-11T12:00:09,Z3-bolum,siparis_id_en_buyuk_anahtar_payi,0.0,%,1,anahtar=S001893911,27ca42e5c668
+2026-12-11T12:00:09,Z3-bolum,siparis_id_en_dolu_bolum_bolu_ortalama,1.002,kat,1,"8 bölüm, hash",27ca42e5c668
+2026-12-11T12:00:11,Z3-bolum,urun_magaza_farkli_anahtar,10000,anahtar,1,,27ca42e5c668
+2026-12-11T12:00:11,Z3-bolum,urun_magaza_en_buyuk_anahtar_payi,2.4251,%,1,anahtar=1-16,27ca42e5c668
+2026-12-11T12:00:11,Z3-bolum,urun_magaza_en_dolu_bolum_bolu_ortalama,1.3275,kat,1,"8 bölüm, hash",27ca42e5c668
+2026-12-11T12:00:13,Z3-bolum,urun_id_tuz8_farkli_anahtar,4000,anahtar,1,,27ca42e5c668
+2026-12-11T12:00:13,Z3-bolum,urun_id_tuz8_en_buyuk_anahtar_payi,2.8374,%,1,anahtar=1-7,27ca42e5c668
+2026-12-11T12:00:13,Z3-bolum,urun_id_tuz8_en_dolu_bolum_bolu_ortalama,1.9164,kat,1,"8 bölüm, hash",27ca42e5c668
+2026-12-11T12:00:14,Z3-bolum,urun_id_tuz32_farkli_anahtar,16000,anahtar,1,,27ca42e5c668
+2026-12-11T12:00:14,Z3-bolum,urun_id_tuz32_en_buyuk_anahtar_payi,0.7191,%,1,anahtar=1-15,27ca42e5c668
+2026-12-11T12:00:14,Z3-bolum,urun_id_tuz32_en_dolu_bolum_bolu_ortalama,1.2206,kat,1,"8 bölüm, hash",27ca42e5c668
+2026-12-11T12:00:23,Z3-bolum,join_suresi_tuzsuz,0.7296,s,3,"urun_id ile sort-merge join, 8 bölüm, AQE kapalı",27ca42e5c668
+2026-12-11T12:00:23,Z3-bolum,join_suresi_tuzlu,0.9017,s,3,urun_id+tuz(0..31),27ca42e5c668
+2026-12-11T12:00:33,Z3-idempotent,ciro_tekrarlar_dahil,9846173889.0267,TL,1,,27ca42e5c668
+2026-12-11T12:00:33,Z3-idempotent,ciro_tekrarlar_ayiklanmis,9827109401.9592,TL,1,,27ca42e5c668
+2026-12-11T12:00:33,Z3-idempotent,tekrarin_ciroya_etkisi,0.194,%,1,tekrar ayıklanmasaydı ciro bu kadar fazla görünürdü,27ca42e5c668
+2026-12-11T12:00:42,Z3-idempotent,stok_hareketi_farki,29333,adet,1,tekrarlar sayılsaydı toplam stok bu kadar yanlış olurdu,27ca42e5c668
+2026-12-11T12:01:34,Z5-performans,A_sortmerge_join_sure,2.3149,s,3,2.90 / 2.07 / 1.98,27ca42e5c668
+2026-12-11T12:01:34,Z5-performans,A_broadcast_join_sure,1.2884,s,3,1.20 / 1.45 / 1.22,27ca42e5c668
+2026-12-11T12:01:34,Z5-performans,A_hizlanma,1.7968,kat,1,sort-merge ÷ broadcast,27ca42e5c668
+2026-12-11T12:01:43,Z5-performans,B_shuffle_200_bolum_sure,2.1744,s,3,2.28 / 2.21 / 2.03,27ca42e5c668
+2026-12-11T12:01:47,Z5-performans,B_shuffle_8_bolum_sure,0.9295,s,3,0.93 / 0.94 / 0.91,27ca42e5c668
+2026-12-11T12:01:47,Z5-performans,B_hizlanma,2.3394,kat,1,200 ÷ 8 bölüm,27ca42e5c668
+2026-12-11T12:05:36,Z7-delta,surum_sayisi,3,sürüm,1,,27ca42e5c668
+2026-12-11T12:05:36,Z7-delta,surum0_satir,2808949,satır,1,2026-12-09 hariç (versionAsOf 0 ile okundu),27ca42e5c668
+2026-12-11T12:05:36,Z7-delta,surum1_satir,2989022,satır,1,2026-12-09 eklendi,27ca42e5c668
+2026-12-11T12:05:36,Z7-delta,guncel_satir,2989022,satır,1,OPTIMIZE satır sayısını değiştirmez,27ca42e5c668
+2026-12-11T12:05:36,Z7-delta,optimize_oncesi_dosya,420,dosya,1,,27ca42e5c668
+2026-12-11T12:05:36,Z7-delta,optimize_sonrasi_dosya,14,dosya,1,,27ca42e5c668
+2026-12-11T12:05:36,Z7-delta,optimize_eklenen_silinen,14/420,dosya,1,,27ca42e5c668
+2026-12-11T12:07:59,Z7-atomik,delta_okunan_satir_once,2989022,satır,1,yazma_surumu=[1],27ca42e5c668
+2026-12-11T12:08:01,Z7-atomik,parquet_okunan_satir_once,2989022,satır,1,48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1],27ca42e5c668
+2026-12-11T12:09:38,Z7-atomik,delta_okunan_satir_sonra,2989022,satır,1,yazma_surumu=[1],27ca42e5c668
+2026-12-11T12:09:39,Z7-atomik,parquet_okunan_satir_sonra,2989022,satır,1,48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1],27ca42e5c668
+2026-12-11T12:15:07,Z8-akis,ana_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,27ca42e5c668
+2026-12-11T12:15:07,Z8-akis,ana_kafka_mesaj,7515,mesaj,1,tekrarlar dahil,27ca42e5c668
+2026-12-11T12:15:07,Z8-akis,ana_kirli_atilan,9,mesaj,1,zorunlu alanı eksik/boş,27ca42e5c668
+2026-12-11T12:15:07,Z8-akis,ana_tekrar,15,mesaj,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T12:15:07,Z8-akis,ana_tekil_gecerli_beklenen,7491,olay,1,,27ca42e5c668
+2026-12-11T12:15:07,Z8-akis,ana_gec_olay_orani,14.9913,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,27ca42e5c668
+2026-12-11T12:15:07,Z8-akis,ana_bolum_dolulugu,0:746 1:1740 2:527 3:956 4:1287 5:2259,mesaj,1,en dolu ÷ ortalama = 1.80,27ca42e5c668
+2026-12-11T12:15:16,Z8-akis,ana_ciro_ciktidaki_olay,7491,olay,1,,27ca42e5c668
+2026-12-11T12:15:16,Z8-akis,ana_ciro_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım watermark=150 seconds,27ca42e5c668
+2026-12-11T12:15:19,Z8-akis,ana_stok_ciktidaki_olay,7491,olay,1,,27ca42e5c668
+2026-12-11T12:15:19,Z8-akis,ana_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım watermark=150 seconds,27ca42e5c668
+2026-12-11T12:20:29,Z8-akis,wm-gec03_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,27ca42e5c668
+2026-12-11T12:20:29,Z8-akis,wm-gec03_kafka_mesaj,7518,mesaj,1,tekrarlar dahil,27ca42e5c668
+2026-12-11T12:20:29,Z8-akis,wm-gec03_kirli_atilan,6,mesaj,1,zorunlu alanı eksik/boş,27ca42e5c668
+2026-12-11T12:20:29,Z8-akis,wm-gec03_tekrar,18,mesaj,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T12:20:29,Z8-akis,wm-gec03_tekil_gecerli_beklenen,7494,olay,1,,27ca42e5c668
+2026-12-11T12:20:29,Z8-akis,wm-gec03_gec_olay_orani,31.2917,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,27ca42e5c668
+2026-12-11T12:20:29,Z8-akis,wm-gec03_bolum_dolulugu,0:738 1:1749 2:540 3:925 4:1330 5:2236,mesaj,1,en dolu ÷ ortalama = 1.78,27ca42e5c668
+2026-12-11T12:20:34,Z8-akis,wm-gec03_ciro_ciktidaki_olay,7494,olay,1,,27ca42e5c668
+2026-12-11T12:20:34,Z8-akis,wm-gec03_ciro_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım watermark=150 seconds,27ca42e5c668
+2026-12-11T12:20:37,Z8-akis,wm-gec03_stok_ciktidaki_olay,7494,olay,1,,27ca42e5c668
+2026-12-11T12:20:37,Z8-akis,wm-gec03_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım watermark=150 seconds,27ca42e5c668
+2026-12-11T12:25:43,Z8-akis,wm30-kart_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,27ca42e5c668
+2026-12-11T12:25:46,Z8-akis,wm30-kart_kafka_mesaj,7515,mesaj,1,tekrarlar dahil,27ca42e5c668
+2026-12-11T12:25:46,Z8-akis,wm30-kart_kirli_atilan,9,mesaj,1,zorunlu alanı eksik/boş,27ca42e5c668
+2026-12-11T12:25:46,Z8-akis,wm30-kart_tekrar,15,mesaj,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T12:25:46,Z8-akis,wm30-kart_tekil_gecerli_beklenen,7491,olay,1,,27ca42e5c668
+2026-12-11T12:25:46,Z8-akis,wm30-kart_gec_olay_orani,14.9913,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,27ca42e5c668
+2026-12-11T12:25:46,Z8-akis,wm30-kart_bolum_dolulugu,0:746 1:1740 2:527 3:956 4:1287 5:2259,mesaj,1,en dolu ÷ ortalama = 1.80,27ca42e5c668
+2026-12-11T12:25:52,Z8-akis,wm30-kart_ciro_ciktidaki_olay,6842,olay,1,,27ca42e5c668
+2026-12-11T12:25:52,Z8-akis,wm30-kart_ciro_sayima_girmeyen,649,olay,1,%8.664 · (−) ise fazla sayım watermark=30 seconds,27ca42e5c668
+2026-12-11T12:25:55,Z8-akis,wm30-kart_stok_ciktidaki_olay,7491,olay,1,,27ca42e5c668
+2026-12-11T12:25:55,Z8-akis,wm30-kart_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım watermark=30 seconds,27ca42e5c668
+2026-12-11T12:31:00,Z8-akis,wm30-gec03_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,27ca42e5c668
+2026-12-11T12:31:00,Z8-akis,wm30-gec03_kafka_mesaj,7518,mesaj,1,tekrarlar dahil,27ca42e5c668
+2026-12-11T12:31:00,Z8-akis,wm30-gec03_kirli_atilan,6,mesaj,1,zorunlu alanı eksik/boş,27ca42e5c668
+2026-12-11T12:31:00,Z8-akis,wm30-gec03_tekrar,18,mesaj,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T12:31:00,Z8-akis,wm30-gec03_tekil_gecerli_beklenen,7494,olay,1,,27ca42e5c668
+2026-12-11T12:31:00,Z8-akis,wm30-gec03_gec_olay_orani,31.2917,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,27ca42e5c668
+2026-12-11T12:31:00,Z8-akis,wm30-gec03_bolum_dolulugu,0:738 1:1749 2:540 3:925 4:1330 5:2236,mesaj,1,en dolu ÷ ortalama = 1.78,27ca42e5c668
+2026-12-11T12:31:08,Z8-akis,wm30-gec03_ciro_ciktidaki_olay,6058,olay,1,,27ca42e5c668
+2026-12-11T12:31:08,Z8-akis,wm30-gec03_ciro_sayima_girmeyen,1436,olay,1,%19.162 · (−) ise fazla sayım watermark=30 seconds,27ca42e5c668
+2026-12-11T12:31:11,Z8-akis,wm30-gec03_stok_ciktidaki_olay,7494,olay,1,,27ca42e5c668
+2026-12-11T12:31:11,Z8-akis,wm30-gec03_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım watermark=30 seconds,27ca42e5c668
+2026-12-11T12:36:08,Z8-yeniden,yeniden_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,27ca42e5c668
+2026-12-11T12:36:08,Z8-yeniden,yeniden_kafka_mesaj,7515,mesaj,1,tekrarlar dahil,27ca42e5c668
+2026-12-11T12:36:08,Z8-yeniden,yeniden_kirli_atilan,9,mesaj,1,zorunlu alanı eksik/boş,27ca42e5c668
+2026-12-11T12:36:08,Z8-yeniden,yeniden_tekrar,15,mesaj,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T12:36:08,Z8-yeniden,yeniden_tekil_gecerli_beklenen,7491,olay,1,,27ca42e5c668
+2026-12-11T12:36:08,Z8-yeniden,yeniden_gec_olay_orani,14.9913,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,27ca42e5c668
+2026-12-11T12:36:08,Z8-yeniden,yeniden_bolum_dolulugu,0:747 1:1740 2:526 3:956 4:1287 5:2259,mesaj,1,en dolu ÷ ortalama = 1.80,27ca42e5c668
+2026-12-11T12:36:14,Z8-yeniden,yeniden_ciro_ciktidaki_olay,7491,olay,1,,27ca42e5c668
+2026-12-11T12:36:14,Z8-yeniden,yeniden_ciro_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım ayni checkpoint,27ca42e5c668
+2026-12-11T12:36:17,Z8-yeniden,yeniden_stok_ciktidaki_olay,7491,olay,1,,27ca42e5c668
+2026-12-11T12:36:17,Z8-yeniden,yeniden_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım ayni checkpoint,27ca42e5c668
+2026-12-11T12:41:09,Z8-yeniden,yeniden-kontrol_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,27ca42e5c668
+2026-12-11T12:41:09,Z8-yeniden,yeniden-kontrol_kafka_mesaj,7515,mesaj,1,tekrarlar dahil,27ca42e5c668
+2026-12-11T12:41:09,Z8-yeniden,yeniden-kontrol_kirli_atilan,9,mesaj,1,zorunlu alanı eksik/boş,27ca42e5c668
+2026-12-11T12:41:09,Z8-yeniden,yeniden-kontrol_tekrar,15,mesaj,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T12:41:09,Z8-yeniden,yeniden-kontrol_tekil_gecerli_beklenen,7491,olay,1,,27ca42e5c668
+2026-12-11T12:41:09,Z8-yeniden,yeniden-kontrol_gec_olay_orani,14.9913,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,27ca42e5c668
+2026-12-11T12:41:09,Z8-yeniden,yeniden-kontrol_bolum_dolulugu,0:746 1:1740 2:526 3:957 4:1287 5:2259,mesaj,1,en dolu ÷ ortalama = 1.80,27ca42e5c668
+2026-12-11T12:41:14,Z8-yeniden,yeniden-kontrol_ciro_ciktidaki_olay,2296,olay,1,,27ca42e5c668
+2026-12-11T12:41:14,Z8-yeniden,yeniden-kontrol_ciro_sayima_girmeyen,5195,olay,1,%69.350 · (−) ise fazla sayım yeni checkpoint+latest,27ca42e5c668
+2026-12-11T12:41:17,Z8-yeniden,yeniden-kontrol_stok_ciktidaki_olay,2412,olay,1,,27ca42e5c668
+2026-12-11T12:41:17,Z8-yeniden,yeniden-kontrol_stok_sayima_girmeyen,5079,olay,1,%67.801 · (−) ise fazla sayım yeni checkpoint+latest,27ca42e5c668
+2026-12-11T12:46:24,Z11-kafka,kirilma-kafka_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,27ca42e5c668
+2026-12-11T12:46:24,Z11-kafka,kirilma-kafka_kafka_mesaj,7515,mesaj,1,tekrarlar dahil,27ca42e5c668
+2026-12-11T12:46:24,Z11-kafka,kirilma-kafka_kirli_atilan,9,mesaj,1,zorunlu alanı eksik/boş,27ca42e5c668
+2026-12-11T12:46:24,Z11-kafka,kirilma-kafka_tekrar,15,mesaj,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T12:46:24,Z11-kafka,kirilma-kafka_tekil_gecerli_beklenen,7491,olay,1,,27ca42e5c668
+2026-12-11T12:46:24,Z11-kafka,kirilma-kafka_gec_olay_orani,14.9913,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,27ca42e5c668
+2026-12-11T12:46:25,Z11-kafka,kirilma-kafka_bolum_dolulugu,0:746 1:1740 2:526 3:956 4:1287 5:2260,mesaj,1,en dolu ÷ ortalama = 1.80,27ca42e5c668
+2026-12-11T12:46:32,Z11-kafka,kirilma-kafka_ciro_ciktidaki_olay,7491,olay,1,,27ca42e5c668
+2026-12-11T12:46:32,Z11-kafka,kirilma-kafka_ciro_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım,27ca42e5c668
+2026-12-11T12:46:36,Z11-kafka,kirilma-kafka_stok_ciktidaki_olay,7491,olay,1,,27ca42e5c668
+2026-12-11T12:46:36,Z11-kafka,kirilma-kafka_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım,27ca42e5c668
+2026-12-11T12:49:29,Z11-s3,delta_okunan_satir_s3-kesintisi-sonrasi,2989022,satır,1,yazma_surumu=[3],27ca42e5c668
+2026-12-11T12:49:30,Z11-s3,parquet_okunan_satir_s3-kesintisi-sonrasi,2989022,satır,1,48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1],27ca42e5c668
+2026-12-11T12:55:41,Z11-tepe,tepe_kafka_mesaj,306628,mesaj,1,tekrarlar dahil,27ca42e5c668
+2026-12-11T12:55:41,Z11-tepe,tepe_kirli_atilan,539,mesaj,1,zorunlu alanı eksik/boş,27ca42e5c668
+2026-12-11T12:55:41,Z11-tepe,tepe_tekrar,628,mesaj,1,"aynı (siparis_id, olay_zamani)",27ca42e5c668
+2026-12-11T12:55:41,Z11-tepe,tepe_tekil_gecerli_beklenen,305461,olay,1,,27ca42e5c668
+2026-12-11T12:55:41,Z11-tepe,tepe_gec_olay_orani,14.8791,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,27ca42e5c668
+2026-12-11T12:55:41,Z11-tepe,tepe_bolum_dolulugu,0:29422 1:71930 2:20218 3:39287 4:55109 5:90662,mesaj,1,en dolu ÷ ortalama = 1.77,27ca42e5c668
+2026-12-11T12:55:55,Z11-tepe,tepe_ciro_ciktidaki_olay,305461,olay,1,,27ca42e5c668
+2026-12-11T12:55:55,Z11-tepe,tepe_ciro_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım,27ca42e5c668
+2026-12-11T12:56:02,Z11-tepe,tepe_stok_ciktidaki_olay,305461,olay,1,,27ca42e5c668
+2026-12-11T12:56:03,Z11-tepe,tepe_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım,27ca42e5c668
+2026-12-11T13:12:48,Z11-kafka,kirilma-kafka_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,771202becf95
+2026-12-11T13:12:48,Z11-kafka,kirilma-kafka_kafka_mesaj,7515,mesaj,1,tekrarlar dahil,771202becf95
+2026-12-11T13:12:48,Z11-kafka,kirilma-kafka_kirli_atilan,9,mesaj,1,zorunlu alanı eksik/boş,771202becf95
+2026-12-11T13:12:48,Z11-kafka,kirilma-kafka_tekrar,15,mesaj,1,"aynı (siparis_id, olay_zamani)",771202becf95
+2026-12-11T13:12:48,Z11-kafka,kirilma-kafka_tekil_gecerli_beklenen,7491,olay,1,,771202becf95
+2026-12-11T13:12:48,Z11-kafka,kirilma-kafka_gec_olay_orani,14.9913,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,771202becf95
+2026-12-11T13:12:48,Z11-kafka,kirilma-kafka_bolum_dolulugu,0:746 1:1741 2:526 3:956 4:1287 5:2259,mesaj,1,en dolu ÷ ortalama = 1.80,771202becf95
+2026-12-11T13:12:58,Z11-kafka,kirilma-kafka_ciro_ciktidaki_olay,7491,olay,1,,771202becf95
+2026-12-11T13:12:58,Z11-kafka,kirilma-kafka_ciro_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım,771202becf95
+2026-12-11T13:13:03,Z11-kafka,kirilma-kafka_stok_ciktidaki_olay,7491,olay,1,,771202becf95
+2026-12-11T13:13:03,Z11-kafka,kirilma-kafka_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım,771202becf95
+2026-12-11T13:16:10,Z11-s3,delta_okunan_satir_s3-kesintisi-sonrasi,2989022,satır,1,yazma_surumu=[3],771202becf95
+2026-12-11T13:16:13,Z11-s3,parquet_okunan_satir_s3-kesintisi-sonrasi,2989022,satır,1,48 dosya · _temporary 0 · _SUCCESS 1 · surum=[1],771202becf95
+2026-12-11T13:22:37,Z11-tepe,tepe_kafka_mesaj,306628,mesaj,1,tekrarlar dahil,771202becf95
+2026-12-11T13:22:37,Z11-tepe,tepe_kirli_atilan,539,mesaj,1,zorunlu alanı eksik/boş,771202becf95
+2026-12-11T13:22:37,Z11-tepe,tepe_tekrar,628,mesaj,1,"aynı (siparis_id, olay_zamani)",771202becf95
+2026-12-11T13:22:37,Z11-tepe,tepe_tekil_gecerli_beklenen,305461,olay,1,,771202becf95
+2026-12-11T13:22:37,Z11-tepe,tepe_gec_olay_orani,14.8791,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s,771202becf95
+2026-12-11T13:22:37,Z11-tepe,tepe_bolum_dolulugu,0:29431 1:71920 2:20217 3:39285 4:55117 5:90658,mesaj,1,en dolu ÷ ortalama = 1.77,771202becf95
+2026-12-11T13:22:47,Z11-tepe,tepe_ciro_ciktidaki_olay,305461,olay,1,,771202becf95
+2026-12-11T13:22:47,Z11-tepe,tepe_ciro_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım,771202becf95
+2026-12-11T13:22:52,Z11-tepe,tepe_stok_ciktidaki_olay,305461,olay,1,,771202becf95
+2026-12-11T13:22:52,Z11-tepe,tepe_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım,771202becf95
+2026-12-11T13:28:23,Z11-gec,gec10dk_uretici_gonderilen,7500,olay,1,üretici çıktısı; tekrarlar hariç,771202becf95
+2026-12-11T13:28:23,Z11-gec,gec10dk_kafka_mesaj,7512,mesaj,1,tekrarlar dahil,771202becf95
+2026-12-11T13:28:23,Z11-gec,gec10dk_kirli_atilan,12,mesaj,1,zorunlu alanı eksik/boş,771202becf95
+2026-12-11T13:28:23,Z11-gec,gec10dk_tekrar,12,mesaj,1,"aynı (siparis_id, olay_zamani)",771202becf95
+2026-12-11T13:28:23,Z11-gec,gec10dk_tekil_gecerli_beklenen,7488,olay,1,,771202becf95
+2026-12-11T13:28:23,Z11-gec,gec10dk_gec_olay_orani,49.5726,%,1,Kafka'ya varışı olay zamanından >20 s sonra · en fazla 600 s,771202becf95
+2026-12-11T13:28:23,Z11-gec,gec10dk_bolum_dolulugu,0:773 1:1789 2:499 3:961 4:1369 5:2121,mesaj,1,en dolu ÷ ortalama = 1.69,771202becf95
+2026-12-11T13:28:34,Z11-gec,gec10dk_ciro_ciktidaki_olay,5327,olay,1,,771202becf95
+2026-12-11T13:28:34,Z11-gec,gec10dk_ciro_sayima_girmeyen,2161,olay,1,%28.860 · (−) ise fazla sayım watermark=150 seconds,771202becf95
+2026-12-11T13:28:39,Z11-gec,gec10dk_stok_ciktidaki_olay,7488,olay,1,,771202becf95
+2026-12-11T13:28:39,Z11-gec,gec10dk_stok_sayima_girmeyen,0,olay,1,%0.000 · (−) ise fazla sayım watermark=150 seconds,771202becf95
+2026-12-11T13:29:20,Z6-servis,magaza_belgesi_ortalama_boyut,6.3055,KB,1,gömülü desen dizisiyle · MongoDB belge sınırı 16 MB,771202becf95
+2026-12-11T13:29:25,Z6-servis,yuklenen_belge,urunler=500 magazalar=20 stok_anlik=500 ciro_pencere=380,belge,1,,771202becf95
+2026-12-11T13:29:29,Z6-servis,E1_urun_stok_p50,1.036,ms,2000,"find_one(_id=urun_id) — pano/mağaza terminali, en sık sorgu",771202becf95
+2026-12-11T13:29:29,Z6-servis,E1_urun_stok_p99,5.223,ms,2000,"find_one(_id=urun_id) — pano/mağaza terminali, en sık sorgu",771202becf95
+2026-12-11T13:29:31,Z6-servis,E2_kritik_liste_p50,3.5691,ms,500,find(kritik=true) — indeksli,771202becf95
+2026-12-11T13:29:31,Z6-servis,E2_kritik_liste_p99,5.868,ms,500,find(kritik=true) — indeksli,771202becf95
+2026-12-11T13:29:34,Z6-servis,E3_magaza_desen_gomulu_p50,3.2041,ms,1000,find_one(_id=magaza) — haftalık desen tek belgede,771202becf95
+2026-12-11T13:29:34,Z6-servis,E3_magaza_desen_gomulu_p99,5.5464,ms,1000,find_one(_id=magaza) — haftalık desen tek belgede,771202becf95
+2026-12-11T13:29:35,Z6-servis,E4_en_cok_ciro_10_p50,1.1,ms,500,sort(net_ciro).limit(10) — indeksli,771202becf95
+2026-12-11T13:29:35,Z6-servis,E4_en_cok_ciro_10_p99,4.4695,ms,500,sort(net_ciro).limit(10) — indeksli,771202becf95
+2026-12-11T13:29:36,Z6-servis,E4_en_cok_ciro_10_indekssiz_p50,1.2242,ms,500,"aynı sorgu, indeks kaldırıldı (karşılaştırma)",771202becf95
+2026-12-11T13:29:36,Z6-servis,E4_en_cok_ciro_10_indekssiz_p99,2.2629,ms,500,"aynı sorgu, indeks kaldırıldı (karşılaştırma)",771202becf95
+2026-12-11T13:29:37,Z6-servis,E5_magaza_son_pencereler_p50,1.0307,ms,1000,akış çıktısı: mağazanın son 12 penceresi (1 saat),771202becf95
+2026-12-11T13:29:38,Z6-servis,E5_magaza_son_pencereler_p99,5.956,ms,1000,akış çıktısı: mağazanın son 12 penceresi (1 saat),771202becf95
+2026-12-11T13:29:40,Z1-hesap,ortalama_hiz,900,olay/s,1,senaryo kartı,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,tepe_hiz,7200,olay/s,1,kart: tepe çarpanı 8,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,gunluk_olay,77760000,olay/gün,1,ortalama hız × 86.400,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,gunluk_ham_json,11.9879,GB/gün,1,× 154.2 bayt/olay (ölçüldü),fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,saklanan_ham_json,13.1267,TB,1,× 1095 gün saklama (kart),fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,saklanan_parquet_snappy,1.677,TB,1,Parquet/JSON oranı 0.128 (ölçüldü),fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,saklanan_parquet_zstd,1.1093,TB,1,Parquet/JSON oranı 0.085 (ölçüldü),fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,saklanan_parquet_gzip,1.0704,TB,1,Parquet/JSON oranı 0.082 (ölçüldü),fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,tepe_giris_bant,1.11,MB/s,1,tepe hız × olay boyutu (sıkıştırmasız),fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,ortalama_giris_bant,0.1387,MB/s,1,,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,kafka_7gun_rf3,0.2517,TB,1,"Kafka'da 7 gün tutma, 3 kopya (üretim önerisi)",fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,x10_tepe_giris_bant,11.0999,MB/s,1,verinin 10 katı,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,x10_saklanan_parquet_zstd,11.0929,TB,1,verinin 10 katı,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,x10_gunluk_olay,777.6,milyon olay/gün,1,verinin 10 katı,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,x100_tepe_giris_bant,110.9988,MB/s,1,verinin 100 katı,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,x100_saklanan_parquet_zstd,110.9294,TB,1,verinin 100 katı,fe6cae0aca03
+2026-12-11T13:29:40,Z1-hesap,x100_gunluk_olay,7776.0,milyon olay/gün,1,verinin 100 katı,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,ana_stok_olaydan_yazmaya_p50,13.65,s,11,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,ana_stok_olaydan_yazmaya_en_fazla,28.41,s,11,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,ana_ciro_olaydan_yazmaya_p50,13.33,s,11,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,ana_ciro_olaydan_yazmaya_en_fazla,28.71,s,11,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,gec10dk_stok_olaydan_yazmaya_p50,15.29,s,11,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,gec10dk_stok_olaydan_yazmaya_en_fazla,32.95,s,11,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,gec10dk_ciro_olaydan_yazmaya_p50,15.36,s,11,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,gec10dk_ciro_olaydan_yazmaya_en_fazla,31.92,s,11,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,kirilma-kafka_stok_olaydan_yazmaya_p50,13.81,s,13,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,kirilma-kafka_stok_olaydan_yazmaya_en_fazla,86.8,s,13,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,kirilma-kafka_ciro_olaydan_yazmaya_p50,15.47,s,13,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,kirilma-kafka_ciro_olaydan_yazmaya_en_fazla,87.07,s,13,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,tepe_stok_olaydan_yazmaya_p50,14.63,s,13,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,tepe_stok_olaydan_yazmaya_en_fazla,19.67,s,13,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,tepe_ciro_olaydan_yazmaya_p50,14.59,s,14,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,tepe_ciro_olaydan_yazmaya_en_fazla,25.17,s,14,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm-gec03_stok_olaydan_yazmaya_p50,14.03,s,11,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm-gec03_stok_olaydan_yazmaya_en_fazla,17.92,s,11,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm-gec03_ciro_olaydan_yazmaya_p50,13.64,s,11,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm-gec03_ciro_olaydan_yazmaya_en_fazla,18.02,s,11,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm30-gec03_stok_olaydan_yazmaya_p50,13.16,s,11,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm30-gec03_stok_olaydan_yazmaya_en_fazla,27.51,s,11,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm30-gec03_ciro_olaydan_yazmaya_p50,13.47,s,11,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm30-gec03_ciro_olaydan_yazmaya_en_fazla,26.72,s,11,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm30-kart_stok_olaydan_yazmaya_p50,13.23,s,10,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm30-kart_stok_olaydan_yazmaya_en_fazla,14.92,s,10,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm30-kart_ciro_olaydan_yazmaya_p50,13.83,s,10,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,wm30-kart_ciro_olaydan_yazmaya_en_fazla,16.75,s,10,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,yeniden_stok_olaydan_yazmaya_p50,13.25,s,8,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,yeniden_stok_olaydan_yazmaya_en_fazla,64.74,s,8,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,yeniden_ciro_olaydan_yazmaya_p50,12.54,s,8,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,yeniden_ciro_olaydan_yazmaya_en_fazla,66.38,s,8,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,yeniden-kontrol_stok_olaydan_yazmaya_p50,13.0,s,7,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,yeniden-kontrol_stok_olaydan_yazmaya_en_fazla,21.73,s,7,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,yeniden-kontrol_ciro_olaydan_yazmaya_p50,13.44,s,8,yığındaki en yeni olay → Delta+Mongo yazımı bitti,fe6cae0aca03
+2026-12-11T13:29:41,Z8-gecikme,yeniden-kontrol_ciro_olaydan_yazmaya_en_fazla,25.01,s,8,uyarı süresi şartı ≤ 120 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_stok_yigin_suresi_ort,13.614,s,10,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_stok_yigin_suresi_en_fazla,16.572,s,10,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_stok_en_buyuk_yigin,754,satır,10,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_stok_girdi_hizi_en_fazla,50.263,olay/s,10,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_stok_islem_hizi_en_fazla,62.516,olay/s,10,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_stok_watermark_atilan_satir,0,satır,10,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_ciro_yigin_suresi_ort,13.594,s,10,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_ciro_yigin_suresi_en_fazla,16.886,s,10,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_ciro_en_buyuk_yigin,754,satır,10,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_ciro_girdi_hizi_en_fazla,50.267,olay/s,10,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_ciro_islem_hizi_en_fazla,65.344,olay/s,10,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,ana_ciro_watermark_atilan_satir,0,satır,10,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_stok_yigin_suresi_ort,14.776,s,10,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_stok_yigin_suresi_en_fazla,18.546,s,10,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_stok_en_buyuk_yigin,753,satır,10,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_stok_girdi_hizi_en_fazla,51.329,olay/s,10,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_stok_islem_hizi_en_fazla,59.783,olay/s,10,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_stok_watermark_atilan_satir,0,satır,10,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_ciro_yigin_suresi_ort,15.234,s,10,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_ciro_yigin_suresi_en_fazla,18.582,s,10,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_ciro_en_buyuk_yigin,753,satır,10,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_ciro_girdi_hizi_en_fazla,52.411,olay/s,10,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_ciro_islem_hizi_en_fazla,57.219,olay/s,10,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,gec10dk_ciro_watermark_atilan_satir,2165,satır,10,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_stok_yigin_suresi_ort,25.654,s,11,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_stok_yigin_suresi_en_fazla,86.206,s,11,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_stok_en_buyuk_yigin,4311,satır,11,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_stok_girdi_hizi_en_fazla,50.701,olay/s,11,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_stok_islem_hizi_en_fazla,312.085,olay/s,11,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_stok_watermark_atilan_satir,0,satır,11,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_ciro_yigin_suresi_ort,25.86,s,11,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_ciro_yigin_suresi_en_fazla,86.307,s,11,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_ciro_en_buyuk_yigin,4311,satır,11,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_ciro_girdi_hizi_en_fazla,51.031,olay/s,11,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_ciro_islem_hizi_en_fazla,319.152,olay/s,11,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,kirilma-kafka_ciro_watermark_atilan_satir,0,satır,11,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_stok_yigin_suresi_ort,14.932,s,12,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_stok_yigin_suresi_en_fazla,19.307,s,12,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_stok_en_buyuk_yigin,51108,satır,12,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_stok_girdi_hizi_en_fazla,2806.32,olay/s,12,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_stok_islem_hizi_en_fazla,3849.364,olay/s,12,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_stok_watermark_atilan_satir,0,satır,12,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_ciro_yigin_suresi_ort,14.153,s,13,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_ciro_yigin_suresi_en_fazla,17.25,s,13,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_ciro_en_buyuk_yigin,45094,satır,13,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_ciro_girdi_hizi_en_fazla,2806.32,olay/s,13,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_ciro_islem_hizi_en_fazla,3636.026,olay/s,13,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,tepe_ciro_watermark_atilan_satir,0,satır,13,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_stok_yigin_suresi_ort,13.249,s,11,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_stok_yigin_suresi_en_fazla,15.374,s,11,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_stok_en_buyuk_yigin,753,satır,11,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_stok_girdi_hizi_en_fazla,51.422,olay/s,11,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_stok_islem_hizi_en_fazla,61.344,olay/s,11,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_stok_watermark_atilan_satir,0,satır,11,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_ciro_yigin_suresi_ort,12.754,s,10,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_ciro_yigin_suresi_en_fazla,14.402,s,10,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_ciro_en_buyuk_yigin,753,satır,10,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_ciro_girdi_hizi_en_fazla,50.203,olay/s,10,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_ciro_islem_hizi_en_fazla,76.198,olay/s,10,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm-gec03_ciro_watermark_atilan_satir,0,satır,10,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_stok_yigin_suresi_ort,12.714,s,10,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_stok_yigin_suresi_en_fazla,15.057,s,10,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_stok_en_buyuk_yigin,755,satır,10,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_stok_girdi_hizi_en_fazla,50.337,olay/s,10,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_stok_islem_hizi_en_fazla,73.076,olay/s,10,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_stok_watermark_atilan_satir,0,satır,10,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_ciro_yigin_suresi_ort,13.116,s,10,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_ciro_yigin_suresi_en_fazla,14.609,s,10,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_ciro_en_buyuk_yigin,755,satır,10,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_ciro_girdi_hizi_en_fazla,50.337,olay/s,10,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_ciro_islem_hizi_en_fazla,71.395,olay/s,10,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-gec03_ciro_watermark_atilan_satir,1439,satır,10,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_stok_yigin_suresi_ort,12.939,s,9,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_stok_yigin_suresi_en_fazla,14.315,s,9,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_stok_en_buyuk_yigin,753,satır,9,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_stok_girdi_hizi_en_fazla,50.203,olay/s,9,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_stok_islem_hizi_en_fazla,67.552,olay/s,9,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_stok_watermark_atilan_satir,0,satır,9,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_ciro_yigin_suresi_ort,13.358,s,9,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_ciro_yigin_suresi_en_fazla,16.169,s,9,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_ciro_en_buyuk_yigin,801,satır,9,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_ciro_girdi_hizi_en_fazla,50.691,olay/s,9,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_ciro_islem_hizi_en_fazla,63.028,olay/s,9,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,wm30-kart_ciro_watermark_atilan_satir,650,satır,9,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_stok_yigin_suresi_ort,12.986,s,6,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_stok_yigin_suresi_en_fazla,18.216,s,6,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_stok_en_buyuk_yigin,3211,satır,6,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_stok_girdi_hizi_en_fazla,176.1,olay/s,6,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_stok_islem_hizi_en_fazla,318.9,olay/s,6,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_stok_watermark_atilan_satir,0,satır,6,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_ciro_yigin_suresi_ort,13.335,s,6,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_ciro_yigin_suresi_en_fazla,19.775,s,6,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_ciro_en_buyuk_yigin,3311,satır,6,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_ciro_girdi_hizi_en_fazla,167.425,olay/s,6,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_ciro_islem_hizi_en_fazla,281.835,olay/s,6,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden_ciro_watermark_atilan_satir,0,satır,6,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_stok_yigin_suresi_ort,11.853,s,5,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_stok_yigin_suresi_en_fazla,12.988,s,5,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_stok_en_buyuk_yigin,751,satır,5,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_stok_girdi_hizi_en_fazla,50.07,olay/s,5,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_stok_islem_hizi_en_fazla,60.173,olay/s,5,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_stok_watermark_atilan_satir,0,satır,5,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_ciro_yigin_suresi_ort,12.667,s,6,veri içeren yığınlar,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_ciro_yigin_suresi_en_fazla,14.456,s,6,tetik aralığı 15 s,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_ciro_en_buyuk_yigin,750,satır,6,,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_ciro_girdi_hizi_en_fazla,50.564,olay/s,6,inputRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_ciro_islem_hizi_en_fazla,69.722,olay/s,6,processedRowsPerSecond,fe6cae0aca03
+2026-12-11T13:29:42,Z8-ilerleme,yeniden-kontrol_ciro_watermark_atilan_satir,0,satır,6,stateOperators.numRowsDroppedByWatermark toplamı,fe6cae0aca03

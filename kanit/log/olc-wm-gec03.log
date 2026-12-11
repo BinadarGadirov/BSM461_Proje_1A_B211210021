@@ -1,0 +1,11 @@
+  📏 [Z8-akis] wm-gec03_uretici_gonderilen = 7500 olay  (üretici çıktısı; tekrarlar hariç)
+  📏 [Z8-akis] wm-gec03_kafka_mesaj = 7518 mesaj  (tekrarlar dahil)
+  📏 [Z8-akis] wm-gec03_kirli_atilan = 6 mesaj  (zorunlu alanı eksik/boş)
+  📏 [Z8-akis] wm-gec03_tekrar = 18 mesaj  (aynı (siparis_id, olay_zamani))
+  📏 [Z8-akis] wm-gec03_tekil_gecerli_beklenen = 7494 olay
+  📏 [Z8-akis] wm-gec03_gec_olay_orani = 31.2917 %  (Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s)
+  📏 [Z8-akis] wm-gec03_bolum_dolulugu = 0:738 1:1749 2:540 3:925 4:1330 5:2236 mesaj  (en dolu ÷ ortalama = 1.78)
+  📏 [Z8-akis] wm-gec03_ciro_ciktidaki_olay = 7494 olay
+  📏 [Z8-akis] wm-gec03_ciro_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım watermark=150 seconds)
+  📏 [Z8-akis] wm-gec03_stok_ciktidaki_olay = 7494 olay
+  📏 [Z8-akis] wm-gec03_stok_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım watermark=150 seconds)

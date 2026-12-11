@@ -1,0 +1,33 @@
+  📏 [Z2-bicim] json_okuma_sema_cikarimli = 5.4467 s  (read.json(HAM).count() — şema çıkarımı + okuma)
+  📏 [Z2-bicim] json_okuma_sema_elle = 1.2022 s  (read.schema(SEMA).json(HAM).count())
+  📏 [Z2-bicim] boyut_json = 462.4952 MB  (14 dosya, ham JSONL)
+  📏 [Z2-bicim] sorgu_suresi_json = 2.2109 s  (mağaza başına satış cirosu)
+  📏 [Z2-bicim] boyut_parquet_snappy = 59.0866 MB  (14 dosya · JSON'un %12.8'i)
+  📏 [Z2-bicim] yazma_suresi_parquet_snappy = 10.3575 s
+  📏 [Z2-bicim] sorgu_suresi_parquet_snappy = 0.4272 s  (aynı sorgu · JSON'dan 5.2 kat hızlı)
+  📏 [Z2-bicim] tam_okuma_suresi_parquet_snappy = 0.4481 s  (7 sütunun hepsi (noop yazıcı))
+  📏 [Z2-bicim] boyut_parquet_zstd = 39.0839 MB  (14 dosya · JSON'un %8.5'i)
+  📏 [Z2-bicim] yazma_suresi_parquet_zstd = 8.7091 s
+  📏 [Z2-bicim] sorgu_suresi_parquet_zstd = 0.4143 s  (aynı sorgu · JSON'dan 5.3 kat hızlı)
+  📏 [Z2-bicim] tam_okuma_suresi_parquet_zstd = 0.3741 s  (7 sütunun hepsi (noop yazıcı))
+  📏 [Z2-bicim] boyut_parquet_gzip = 37.7144 MB  (14 dosya · JSON'un %8.2'i)
+  📏 [Z2-bicim] yazma_suresi_parquet_gzip = 6.4291 s
+  📏 [Z2-bicim] sorgu_suresi_parquet_gzip = 0.5917 s  (aynı sorgu · JSON'dan 3.7 kat hızlı)
+  📏 [Z2-bicim] tam_okuma_suresi_parquet_gzip = 0.4018 s  (7 sütunun hepsi (noop yazıcı))
+  📏 [Z4-dosya] kucuk_dosya_yazma_suresi = 164.6942 s  (repartition(200)+partitionBy(tarih))
+  📏 [Z4-dosya] birlesik_14_dosya_sayisi = 14 dosya
+  📏 [Z4-dosya] birlesik_14_ortalama_dosya_boyutu = 9319.9791 KB
+  📏 [Z4-dosya] birlesik_14_listeleme_suresi = 0.0218 s  (S3 özyinelemeli listeleme)
+  📏 [Z4-dosya] birlesik_14_okuma_toplama_suresi = 0.3578 s  (sum(ciro))
+11:58:50 WARN DataSource: All paths were ignored:
+  s3a://islenmis/_kucuk_dosya
+11:58:56 WARN DataSource: All paths were ignored:
+  s3a://islenmis/_kucuk_dosya
+11:59:02 WARN DataSource: All paths were ignored:
+  s3a://islenmis/_kucuk_dosya
+11:59:07 WARN DataSource: All paths were ignored:
+  s3a://islenmis/_kucuk_dosya
+  📏 [Z4-dosya] kucuk_200x14_dosya_sayisi = 2800 dosya
+  📏 [Z4-dosya] kucuk_200x14_ortalama_dosya_boyutu = 62.8799 KB
+  📏 [Z4-dosya] kucuk_200x14_listeleme_suresi = 1.4336 s  (S3 özyinelemeli listeleme)
+  📏 [Z4-dosya] kucuk_200x14_okuma_toplama_suresi = 5.4929 s  (sum(ciro))

@@ -1,0 +1,94 @@
+# Deney A — broadcast hash join
+
+== Physical Plan ==
+AdaptiveSparkPlan (15)
++- Sort (14)
+   +- Exchange (13)
+      +- HashAggregate (12)
+         +- Exchange (11)
+            +- HashAggregate (10)
+               +- Project (9)
+                  +- Project (8)
+                     +- BroadcastHashJoin Inner BuildRight (7)
+                        :- Project (3)
+                        :  +- Filter (2)
+                        :     +- Scan parquet  (1)
+                        +- BroadcastExchange (6)
+                           +- Filter (5)
+                              +- Scan csv  (4)
+
+
+(1) Scan parquet 
+Output [6]: [magaza_id#500, adet#504, birim_fiyat#505, tur#506, zaman#507, tarih#519]
+Batched: true
+Location: InMemoryFileIndex [s3a://islenmis/satis]
+PushedFilters: [In(tur, [iade,satis]), IsNotNull(magaza_id)]
+ReadSchema: struct<magaza_id:int,adet:int,birim_fiyat:double,tur:string,zaman:timestamp>
+
+(2) Filter
+Input [6]: [magaza_id#500, adet#504, birim_fiyat#505, tur#506, zaman#507, tarih#519]
+Condition : (tur#506 IN (satis,iade) AND isnotnull(magaza_id#500))
+
+(3) Project
+Output [5]: [magaza_id#500, tur#506, adet#504, birim_fiyat#505, zaman#507]
+Input [6]: [magaza_id#500, adet#504, birim_fiyat#505, tur#506, zaman#507, tarih#519]
+
+(4) Scan csv 
+Output [3]: [magaza_id#17, sehir#18, metrekare#19]
+Batched: false
+Location: InMemoryFileIndex [s3a://ham/boyut/satis/magazalar.csv]
+PushedFilters: [IsNotNull(magaza_id)]
+ReadSchema: struct<magaza_id:int,sehir:string,metrekare:int>
+
+(5) Filter
+Input [3]: [magaza_id#17, sehir#18, metrekare#19]
+Condition : isnotnull(magaza_id#17)
+
+(6) BroadcastExchange
+Input [3]: [magaza_id#17, sehir#18, metrekare#19]
+Arguments: HashedRelationBroadcastMode(List(cast(input[0, int, false] as bigint)),false), [plan_id=1202]
+
+(7) BroadcastHashJoin
+Left keys [1]: [magaza_id#500]
+Right keys [1]: [magaza_id#17]
+Join type: Inner
+Join condition: None
+
+(8) Project
+Output [7]: [magaza_id#500, tur#506, adet#504, birim_fiyat#505, sehir#18, metrekare#19, from_utc_timestamp(zaman#507, Europe/Istanbul) AS zaman_tr#553]
+Input [8]: [magaza_id#500, tur#506, adet#504, birim_fiyat#505, zaman#507, magaza_id#17, sehir#18, metrekare#19]
+
+(9) Project
+Output [8]: [magaza_id#500, tur#506, adet#504, birim_fiyat#505, sehir#18, metrekare#19, dayofweek(cast(zaman_tr#553 as date)) AS _groupingexpression#580, hour(zaman_tr#553, Some(UTC)) AS _groupingexpression#581]
+Input [7]: [magaza_id#500, tur#506, adet#504, birim_fiyat#505, sehir#18, metrekare#19, zaman_tr#553]
+
+(10) HashAggregate
+Input [8]: [magaza_id#500, tur#506, adet#504, birim_fiyat#505, sehir#18, metrekare#19, _groupingexpression#580, _groupingexpression#581]
+Keys [5]: [magaza_id#500, sehir#18, metrekare#19, _groupingexpression#580, _groupingexpression#581]
+Functions [1]: [partial_sum(CASE WHEN (tur#506 = satis) THEN (cast(adet#504 as double) * birim_fiyat#505) WHEN (tur#506 = iade) THEN (cast(-adet#504 as double) * birim_fiyat#505) ELSE 0.0 END)]
+Aggregate Attributes [1]: [sum#582]
+Results [6]: [magaza_id#500, sehir#18, metrekare#19, _groupingexpression#580, _groupingexpression#581, sum#583]
+
+(11) Exchange
+Input [6]: [magaza_id#500, sehir#18, metrekare#19, _groupingexpression#580, _groupingexpression#581, sum#583]
+Arguments: hashpartitioning(magaza_id#500, sehir#18, metrekare#19, _groupingexpression#580, _groupingexpression#581, 8), ENSURE_REQUIREMENTS, [plan_id=1208]
+
+(12) HashAggregate
+Input [6]: [magaza_id#500, sehir#18, metrekare#19, _groupingexpression#580, _groupingexpression#581, sum#583]
+Keys [5]: [magaza_id#500, sehir#18, metrekare#19, _groupingexpression#580, _groupingexpression#581]
+Functions [1]: [sum(CASE WHEN (tur#506 = satis) THEN (cast(adet#504 as double) * birim_fiyat#505) WHEN (tur#506 = iade) THEN (cast(-adet#504 as double) * birim_fiyat#505) ELSE 0.0 END)]
+Aggregate Attributes [1]: [sum(CASE WHEN (tur#506 = satis) THEN (cast(adet#504 as double) * birim_fiyat#505) WHEN (tur#506 = iade) THEN (cast(-adet#504 as double) * birim_fiyat#505) ELSE 0.0 END)#572]
+Results [6]: [magaza_id#500, sehir#18, metrekare#19, _groupingexpression#580 AS gun#562, _groupingexpression#581 AS saat#563, sum(CASE WHEN (tur#506 = satis) THEN (cast(adet#504 as double) * birim_fiyat#505) WHEN (tur#506 = iade) THEN (cast(-adet#504 as double) * birim_fiyat#505) ELSE 0.0 END)#572 AS ciro#573]
+
+(13) Exchange
+Input [6]: [magaza_id#500, sehir#18, metrekare#19, gun#562, saat#563, ciro#573]
+Arguments: rangepartitioning(ciro#573 DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=1211]
+
+(14) Sort
+Input [6]: [magaza_id#500, sehir#18, metrekare#19, gun#562, saat#563, ciro#573]
+Arguments: [ciro#573 DESC NULLS LAST], true, 0
+
+(15) AdaptiveSparkPlan
+Output [6]: [magaza_id#500, sehir#18, metrekare#19, gun#562, saat#563, ciro#573]
+Arguments: isFinalPlan=false
+

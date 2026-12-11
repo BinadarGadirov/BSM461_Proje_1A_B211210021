@@ -1,0 +1,18 @@
+  ortalama_hiz                                           900.00 olay/s   senaryo kartı
+  tepe_hiz                                             7,200.00 olay/s   kart: tepe çarpanı 8
+  gunluk_olay                                     77,760,000.00 olay/gün ortalama hız × 86.400
+  gunluk_ham_json                                         11.99 GB/gün   × 154.2 bayt/olay (ölçüldü)
+  saklanan_ham_json                                       13.13 TB       × 1095 gün saklama (kart)
+  saklanan_parquet_snappy                                  1.68 TB       Parquet/JSON oranı 0.128 (ölçüldü)
+  saklanan_parquet_zstd                                    1.11 TB       Parquet/JSON oranı 0.085 (ölçüldü)
+  saklanan_parquet_gzip                                    1.07 TB       Parquet/JSON oranı 0.082 (ölçüldü)
+  tepe_giris_bant                                          1.11 MB/s     tepe hız × olay boyutu (sıkıştırmasız)
+  ortalama_giris_bant                                      0.14 MB/s     
+  kafka_7gun_rf3                                           0.25 TB       Kafka'da 7 gün tutma, 3 kopya (üretim önerisi)
+  x10_tepe_giris_bant                                     11.10 MB/s     verinin 10 katı
+  x10_saklanan_parquet_zstd                               11.09 TB       verinin 10 katı
+  x10_gunluk_olay                                        777.60 milyon olay/gün verinin 10 katı
+  x100_tepe_giris_bant                                   111.00 MB/s     verinin 100 katı
+  x100_saklanan_parquet_zstd                             110.93 TB       verinin 100 katı
+  x100_gunluk_olay                                     7,776.00 milyon olay/gün verinin 100 katı
+✓ 17 hesap satırı eklendi

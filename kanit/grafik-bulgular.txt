@@ -1,0 +1,5 @@
+G1: İlk 5 ürün toplam net cironun %50.4'ini getiriyor; tek başına ürün 1 olayların %22.6'inde geçiyor (çarpık dağılım — bölüm anahtarı kararını etkiler).
+G2: Kategoriler arasında iade oranı %4.41–%4.51 aralığında (genel %4.45); fark 0.10 puan — iade, kategoriden bağımsız görünüyor. Ürün düzeyinde aralık %2.0–%7.2 (az satışlı ürünlerde gürültü).
+G3: Cumartesi cirosu Pzt–Per ortalamasının 1.60 katı, Pazar 1.50, Cuma 1.20 katı; günün en yoğun saati 19:00 (en sakin açık saatin 4.3 katı). Mağazalar 09–22 arası açık.
+G4: Ciroda en büyük iki mağaza 16 ve 18 (diğerlerinin yaklaşık 3.0 katı); ama m² başına en verimli mağaza 9 (Bursa, 927 bin TL/m²), en düşük 7 (İstanbul, 591 bin TL/m²).
+G5: Akış çıktısında 2 pencere, pencere başına ortalama 3746 olay.

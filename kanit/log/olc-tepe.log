@@ -1,0 +1,10 @@
+  📏 [Z11-tepe] tepe_kafka_mesaj = 306628 mesaj  (tekrarlar dahil)
+  📏 [Z11-tepe] tepe_kirli_atilan = 539 mesaj  (zorunlu alanı eksik/boş)
+  📏 [Z11-tepe] tepe_tekrar = 628 mesaj  (aynı (siparis_id, olay_zamani))
+  📏 [Z11-tepe] tepe_tekil_gecerli_beklenen = 305461 olay
+  📏 [Z11-tepe] tepe_gec_olay_orani = 14.8791 %  (Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s)
+  📏 [Z11-tepe] tepe_bolum_dolulugu = 0:29431 1:71920 2:20217 3:39285 4:55117 5:90658 mesaj  (en dolu ÷ ortalama = 1.77)
+  📏 [Z11-tepe] tepe_ciro_ciktidaki_olay = 305461 olay
+  📏 [Z11-tepe] tepe_ciro_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım)
+  📏 [Z11-tepe] tepe_stok_ciktidaki_olay = 305461 olay
+  📏 [Z11-tepe] tepe_stok_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım)

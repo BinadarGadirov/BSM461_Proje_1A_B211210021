@@ -1,0 +1,11 @@
+  📏 [Z8-yeniden] yeniden_uretici_gonderilen = 7500 olay  (üretici çıktısı; tekrarlar hariç)
+  📏 [Z8-yeniden] yeniden_kafka_mesaj = 7515 mesaj  (tekrarlar dahil)
+  📏 [Z8-yeniden] yeniden_kirli_atilan = 9 mesaj  (zorunlu alanı eksik/boş)
+  📏 [Z8-yeniden] yeniden_tekrar = 15 mesaj  (aynı (siparis_id, olay_zamani))
+  📏 [Z8-yeniden] yeniden_tekil_gecerli_beklenen = 7491 olay
+  📏 [Z8-yeniden] yeniden_gec_olay_orani = 14.9913 %  (Kafka'ya varışı olay zamanından >20 s sonra · en fazla 120 s)
+  📏 [Z8-yeniden] yeniden_bolum_dolulugu = 0:747 1:1740 2:526 3:956 4:1287 5:2259 mesaj  (en dolu ÷ ortalama = 1.80)
+  📏 [Z8-yeniden] yeniden_ciro_ciktidaki_olay = 7491 olay
+  📏 [Z8-yeniden] yeniden_ciro_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım ayni checkpoint)
+  📏 [Z8-yeniden] yeniden_stok_ciktidaki_olay = 7491 olay
+  📏 [Z8-yeniden] yeniden_stok_sayima_girmeyen = 0 olay  (%0.000 · (−) ise fazla sayım ayni checkpoint)
